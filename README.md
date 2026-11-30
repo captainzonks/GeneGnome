@@ -8,8 +8,8 @@ Description: Overview, architecture, deployment, security model, and measured
              performance for the GeneGnome genetic data processing platform
 Author: Matt Barham
 Created: 2025-11-22
-Modified: 2026-11-26
-Version: 1.7.0
+Modified: 2026-11-30
+Version: 1.7.1
 ==============================================================================
 Document Type: Reference
 Audience: Developer, Operator
@@ -113,6 +113,8 @@ Full policy in [PRIVACY.md](PRIVACY.md).
 - **Genotype merge** — a 23andMe call made of the panel variant's alleles
   counts as genotyped; otherwise the imputed value is used. With neither, the
   user's sample is written as missing (`.|.`, empty dosage, source `Missing`)
+- **Build check** — input that is not on GRCh37/hg19 fails the job
+  (`app/src/build_check.rs`)
 - **Quality filtering** — optional R² threshold (none, 0.8, 0.9), applied to
   each variant's imputation quality in the reference panel
 - **Polygenic score pass-through** — an uploaded score table is written to
@@ -466,8 +468,9 @@ point-in-time record of that investigation, not as current output.
 
 - **Autosomes only.** Only chromosomes 1–22 are merged. X, Y and
   mitochondrial variants are not processed.
-- **GRCh37/hg19 only.** No liftover. Inputs on another build will merge
-  incorrectly rather than fail loudly.
+- **GRCh37/hg19 only.** No liftover. A job fails if a file declares another
+  build, or if its positions disagree with the reference panel. A chromosome
+  with fewer than 50 comparable variants is not judged.
 - **No strand flipping.** 23andMe reports the positive strand of GRCh37, the
   panel's strand. A genotype with other alleles is not used.
 - **Fixed merge model.** 50 reference samples plus one user sample. The panel
@@ -528,7 +531,7 @@ cd app         && cargo build --release
 cd ../api-gateway && cargo build --release
 cd ../worker   && cargo build --release
 
-# Test — 86 tests: app 51, api-gateway 23, worker 12
+# Test — 97 tests: app 62, api-gateway 23, worker 12
 cd app         && cargo test
 cd ../api-gateway && cargo test
 cd ../worker   && cargo test

@@ -4,8 +4,8 @@
 // Description: Execute genetics processor on uploaded files
 // Author: Matt Barham
 // Created: 2025-11-06
-// Modified: 2026-11-26
-// Version: 1.2.0
+// Modified: 2026-11-30
+// Version: 1.3.0
 // ==============================================================================
 
 use anyhow::{Context, Result};
@@ -18,6 +18,7 @@ use tracing::info;
 use uuid::Uuid;
 
 // Import from genetics-processor library
+use genetics_processor::build_check;
 use genetics_processor::merge::merge_variant;
 use genetics_processor::models::{MultiSampleVariant, QualityThreshold as ModelQualityThreshold};
 use genetics_processor::parsers::{
@@ -289,10 +290,20 @@ impl JobProcessor {
 
     /// Parse 23andMe genome file
     async fn parse_genome_file(&self, path: &PathBuf) -> Result<Vec<Genome23Record>> {
+        let header = build_check::read_genome_header(path)
+            .context("Failed to read 23andMe genome file header")?;
+        build_check::check_genome_header(&header).context("Unsupported 23andMe genome file")?;
+
         let parser = Genome23Parser::new();
         let records = parser
             .parse(path)
             .context("Failed to parse 23andMe genome file")?;
+        for record in &records {
+            if let Ok(chromosome) = record.chromosome.parse() {
+                build_check::check_position(chromosome, record.position)
+                    .context("Unsupported 23andMe genome file")?;
+            }
+        }
         Ok(records)
     }
 
@@ -317,6 +328,13 @@ impl JobProcessor {
             let records = parser
                 .parse(path)
                 .context(format!("Failed to parse VCF file: {:?}", path))?;
+
+            build_check::check_contigs(&parser.contigs)
+                .with_context(|| format!("Unsupported VCF file {filename}"))?;
+            for record in &records {
+                build_check::check_position(record.chromosome, record.position)
+                    .with_context(|| format!("Unsupported VCF file {filename}"))?;
+            }
 
             let record_count = records.len();
 
@@ -463,6 +481,10 @@ impl JobProcessor {
                 chr_genome.len(),
                 chr_vcf.len()
             );
+
+            // Positions only mean something if both sides use the same build
+            build_check::check_chromosome(chr, &ref_variants, &chr_genome, chr_vcf)
+                .context("Input does not match the reference panel")?;
 
             // Merge this chromosome
             info!(

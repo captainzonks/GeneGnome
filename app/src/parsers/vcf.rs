@@ -4,8 +4,8 @@
 // Description: Parser for VCF (Variant Call Format) files using noodles-vcf
 // Author: Matt Barham
 // Created: 2025-11-03
-// Modified: 2025-11-03
-// Version: 1.0.0
+// Modified: 2026-11-30
+// Version: 1.1.0
 // ==============================================================================
 // References:
 // - VCF 4.2 Spec: https://samtools.github.io/hts-specs/VCFv4.2.pdf
@@ -86,6 +86,10 @@ pub struct VCFParser {
 
     /// Count of error records (for reporting)
     pub error_count: usize,
+
+    /// Contig names and lengths declared by the last parsed file's header;
+    /// contigs without a length are left out
+    pub contigs: Vec<(String, u64)>,
 }
 
 impl Default for VCFParser {
@@ -95,6 +99,7 @@ impl Default for VCFParser {
             max_errors: 1000, // Fail if >1000 bad records
             skipped_count: 0,
             error_count: 0,
+            contigs: Vec::new(),
         }
     }
 }
@@ -147,9 +152,14 @@ impl VCFParser {
             .map_err(|e| VCFParseError::FileOpenError(format!("{}: {}", path.display(), e)))?;
 
         // Read header
-        reader
+        let header = reader
             .read_header()
             .map_err(|e| VCFParseError::HeaderError(format!("{}", e)))?;
+        self.contigs = header
+            .contigs()
+            .iter()
+            .filter_map(|(name, contig)| Some((name.to_string(), contig.length()? as u64)))
+            .collect();
 
         // Parse records
         let mut vcf_records = Vec::new();
@@ -432,5 +442,22 @@ mod tests {
         assert_eq!(records[1].rsid, "chr2:2000:C:T");
         assert_eq!(records[1].dosage, 2.0);
         assert_eq!(records[1].imputation_quality, None);
+    }
+
+    #[test]
+    fn parse_keeps_declared_contig_lengths() {
+        let lines = [
+            "##fileformat=VCFv4.2",
+            "##contig=<ID=1,length=249250621>",
+            "##contig=<ID=2>",
+            "#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO",
+        ];
+        let mut file = tempfile::Builder::new().suffix(".vcf").tempfile().unwrap();
+        std::io::Write::write_all(&mut file, (lines.join("\n") + "\n").as_bytes()).unwrap();
+
+        let mut parser = VCFParser::new();
+        parser.parse(file.path()).unwrap();
+
+        assert_eq!(parser.contigs, [("1".to_string(), 249_250_621)]);
     }
 }

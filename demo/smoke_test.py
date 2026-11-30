@@ -5,11 +5,12 @@
 # Description: Submits the synthetic files through the web proxy, reads the
 #              download credentials from the captured email, downloads the
 #              results and compares every user call with the expected merge.
-#              Standard library only.
+#              Then checks that a genome file on shifted positions, standing in
+#              for another genome build, is refused. Standard library only.
 # Author: Matt Barham
 # Created: 2026-11-26
-# Modified: 2026-11-26
-# Version: 1.0.0
+# Modified: 2026-11-30
+# Version: 1.1.0
 # ==============================================================================
 
 import collections
@@ -85,8 +86,8 @@ def multipart(fields: list[tuple[str, str]], files: list[tuple[str, Path]]):
     }
 
 
-def submit_job() -> str:
-    files = [("genome_file", INPUTS / "genome_demo.txt")]
+def submit_job(genome: Path = INPUTS / "genome_demo.txt") -> str:
+    files = [("genome_file", genome)]
     files += [("vcf_files", INPUTS / f"chr{c}.dose.vcf.gz") for c in range(1, 23)]
     files.append(("pgs_file", INPUTS / "scores.txt"))
     fields = [
@@ -160,6 +161,31 @@ def check_results(archive: bytes) -> None:
     print(f"All {len(expected)} user calls match: {dict(counts)}")
 
 
+def shifted_genome(directory: Path) -> Path:
+    """Copy the genome file with every position moved, as another build would"""
+    lines = []
+    for line in (INPUTS / "genome_demo.txt").read_text().splitlines():
+        if not line.startswith("#"):
+            rsid, chromosome, position, genotype = line.split("\t")
+            line = "\t".join([rsid, chromosome, str(int(position) + 7), genotype])
+        lines.append(line)
+    path = directory / "genome_demo.txt"
+    path.write_text("\n".join(lines) + "\n")
+    return path
+
+
+def check_wrong_build_is_refused() -> None:
+    with tempfile.TemporaryDirectory() as directory:
+        job_id = submit_job(shifted_genome(Path(directory)))
+    status = wait_for(
+        "the shifted job", lambda: job_finished(job_id), JOB_TIMEOUT_SECONDS
+    )
+    assert status == "failed", f"Shifted genome file: job {status}"
+    error = get_json(f"{API}/jobs/{job_id}")["error_message"]
+    assert "another build" in error, f"Unexpected error: {error}"
+    print("Shifted genome file refused")
+
+
 def main() -> None:
     wait_for("the API", lambda: request(f"{API}/ready")[0] == 200, 120)
     job_id = submit_job()
@@ -181,6 +207,7 @@ def main() -> None:
     code, archive = request(f"{API}/download?{query}")
     assert code == 200, f"Download returned {code}: {archive[:300]!r}"
     check_results(archive)
+    check_wrong_build_is_refused()
     print("Demo smoke test passed")
 
 
