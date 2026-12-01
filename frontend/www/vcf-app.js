@@ -606,6 +606,9 @@ Installing bgzip
 ----------------
 🐧 Ubuntu/Debian:    sudo apt install tabix
 🍎 macOS:            brew install htslib
+🐧 Arch Linux:       htslib is in the AUR, not the official repos. Install an AUR
+                     helper such as yay first (https://wiki.archlinux.org/title/AUR_helpers),
+                     then: yay -S htslib
 🪟 Windows:          Install WSL (sudo apt install tabix) OR
                      Conda (conda install -c bioconda htslib) OR
                      Download: https://github.com/samtools/htslib/releases
@@ -641,6 +644,10 @@ if ! command -v bgzip &> /dev/null; then
     echo "Install bgzip:"
     echo "  Ubuntu/Debian: sudo apt install tabix"
     echo "  macOS: brew install htslib"
+    echo "  Arch Linux: htslib is in the AUR, so install an AUR helper (yay, paru) first,"
+    echo "              then: yay -S htslib"
+    echo ""
+    echo "Note: bzip2 and plain gzip do not work. Michigan needs bgzip (BGZF) files."
     exit 1
 fi
 
@@ -685,6 +692,8 @@ if %ERRORLEVEL% NEQ 0 (
     echo   1. Install WSL ^(Windows Subsystem for Linux^) and run: sudo apt install tabix
     echo   2. Install via Conda: conda install -c bioconda htslib
     echo   3. Download from: https://github.com/samtools/htslib/releases
+    echo.
+    echo Note: bzip2 and plain gzip do not work. Michigan needs bgzip ^(BGZF^) files.
     echo.
     pause
     exit /b 1
@@ -735,6 +744,8 @@ if (-not $bgzipExists) {
     Write-Host "  1. Install WSL (Windows Subsystem for Linux) and run: sudo apt install tabix"
     Write-Host "  2. Install via Conda: conda install -c bioconda htslib"
     Write-Host "  3. Download from: https://github.com/samtools/htslib/releases"
+    Write-Host ""
+    Write-Host "Note: bzip2 and plain gzip do not work. Michigan needs bgzip (BGZF) files."
     Write-Host ""
     Read-Host "Press Enter to exit"
     exit 1
