@@ -7,8 +7,8 @@ CHANGELOG.md - Release history
 Description: Notable changes in each release, newest first
 Author: Matt Barham
 Created: 2026-09-27
-Modified: 2026-11-26
-Version: 1.7.0
+Modified: 2026-11-30
+Version: 1.8.0
 ==============================================================================
 Document Type: Changelog
 Audience: Operator, Module Developer
@@ -21,6 +21,16 @@ All notable changes to this project are documented here. The format follows
 follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html). What
 counts as a breaking change for a Spoke module is defined in the Spoke hub's
 ADR-029.
+
+## [1.8.0] - 2026-11-30
+
+### Added
+
+- Reject input that is not on GRCh37 (#66)
+
+### Fixed
+
+- Update yanked sha2 0.11.2 to 0.11.3 (#67)
 
 ## [1.7.0] - 2026-11-26
 
