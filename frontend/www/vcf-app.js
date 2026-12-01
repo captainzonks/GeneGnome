@@ -594,6 +594,20 @@ Quick Start
 
 3. Upload the .vcf.gz files to: https://imputationserver.sph.umich.edu/
 
+Michigan Imputation Server Settings
+-----------------------------------
+- Reference Panel:         1000G Phase 3 v5 (GRCh37/hg19)
+- Input Files:             the 22 .vcf.gz files (chr1 to chr22)
+- Array Build:             GRCh37/hg19
+- rsq Filter:              0.3
+- Phasing Engine:          Eagle v2.4
+- Allele Frequency Check:  Off
+- Mode:                    Quality Control & Imputation
+- AES 256 encryption:      leave unticked
+- Meta-imputation file:    leave unticked
+When the job finishes, the server emails a password for the result zips.
+Extract them, then upload the chr*.dose.vcf.gz files to GeneGnome.
+
 Manual Compression (Advanced)
 ------------------------------
 If you prefer to compress manually:
