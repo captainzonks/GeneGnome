@@ -8,8 +8,8 @@ Description: Overview, architecture, deployment, security model, and measured
              performance for the GeneGnome genetic data processing platform
 Author: Matt Barham
 Created: 2025-11-22
-Modified: 2026-11-30
-Version: 1.7.1
+Modified: 2026-12-01
+Version: 1.7.2
 ==============================================================================
 Document Type: Reference
 Audience: Developer, Operator
@@ -50,8 +50,10 @@ control.
   24 hours
 - Delivers results through a rate-limited, token-gated download endpoint
 
-One measured run of a 6M-variant, 51-sample merge took roughly two minutes on a
-6-core desktop. See [Performance](#performance) for what was measured and how.
+A real job (23andMe file, 22 imputed VCFs and a PGS file, full reference panel,
+Parquet and VCF output) took 8 min 49 s end to end on a 6-core desktop with
+NVMe storage; the merge step alone took about two minutes on an earlier run.
+See [Performance](#performance) for what was measured and how.
 
 **Scope:** autosomes 1–22, GRCh37/hg19, fixed 51-sample merge model. See
 [Limitations](#limitations) before deploying. Known defects and planned work
@@ -407,6 +409,23 @@ code.
 ---
 
 ## Performance
+
+### Full job, measured once
+
+One real job on the deployed instance on 2026-12-01 (v1.8.0): a 23andMe raw
+file, 22 imputed VCFs and a PGS score file, merged against the full reference
+panel into Parquet and VCF output. Host: Ryzen 5600X (6 cores / 12 threads),
+32GB RAM, root filesystem on NVMe.
+
+| Metric | Value |
+|---|---|
+| Total processing time | 8 min 49 s |
+| Covers | chunk reassembly, parsing, build check, 22-chromosome merge, output writes, ZIP |
+| Excludes | browser upload time and email delivery |
+
+This is one run on one machine. Moving the root filesystem to NVMe is what made
+processing much faster than earlier runs, so expect longer times on slower
+storage. The web interface quotes the same figure as a typical time.
 
 ### End-to-end merge, measured once
 
