@@ -9,7 +9,7 @@ Description: Overview, architecture, deployment, security model, and measured
 Author: Matt Barham
 Created: 2025-11-22
 Modified: 2026-12-01
-Version: 1.7.2
+Version: 1.7.3
 ==============================================================================
 Document Type: Reference
 Audience: Developer, Operator
@@ -381,6 +381,32 @@ size limits and retention, per-container memory and CPU limits.
 the download endpoint (token plus password, five-download limit); protection at
 rest is the LUKS volume. Treat the downloaded file as plaintext once it
 reaches your machine.
+
+### Michigan Imputation Server settings
+
+These are the settings used for the author's reference run on the
+[Michigan Imputation Server](https://imputationserver.sph.umich.edu/). The
+rsq filter and allele frequency check were confirmed from the returned data;
+the other settings are the author's recollection of the form.
+
+| Field | Setting |
+|---|---|
+| Reference Panel | 1000G Phase 3 v5 (GRCh37/hg19) |
+| Input Files | the 22 `B.<name>_merged_51samples_chr<N>.vcf.gz` files, after bgzip compression |
+| Array Build | GRCh37/hg19 |
+| rsq Filter | 0.3 (the highest option) |
+| Phasing Engine | Eagle v2.4 |
+| Allele Frequency Check | Off |
+| Mode | Quality Control & Imputation |
+| AES 256 encryption | unticked |
+| Generate Meta-imputation file | unticked |
+
+Tick the two data-use agreement boxes to submit. GeneGnome works on GRCh37 only
+and refuses input from another build, so keep both builds on GRCh37. The
+server's rsq filter is separate from the quality threshold chosen on the
+processing page (default R² ≥ 0.9). When the job finishes, the server emails a
+password for the result zips; extract them and upload the `chr<N>.dose.vcf.gz`
+files to GeneGnome.
 
 ### API
 

@@ -323,6 +323,23 @@
                                     <p style="margin-top: 1rem; margin-bottom: 0.5rem; opacity: 0.85;"><em>💡 Tip: WSL (Option 1) is recommended for genomics work on Windows as it provides a full Linux environment.</em></p>
                                 </div>
                             </details>
+
+                            <details style="margin-top: 1rem; padding: 0.75rem; background: rgba(0,0,0,0.05); border-radius: 4px;">
+                                <summary style="cursor: pointer; font-weight: 600; font-size: 0.95rem;">🧬 Michigan Imputation Server settings (Click to Expand)</summary>
+                                <div style="margin-top: 0.75rem; font-size: 0.875rem; line-height: 1.6;">
+                                    <p style="margin-bottom: 0.5rem;">Submit the 22 compressed <code>.vcf.gz</code> files at the <a href="https://imputationserver.sph.umich.edu/" target="_blank" rel="noopener">Michigan Imputation Server</a> with these settings:</p>
+                                    <ul style="margin-left: 1.25rem; margin-bottom: 0.5rem;">
+                                        <li><strong>Reference Panel:</strong> 1000G Phase 3 v5 (GRCh37/hg19)</li>
+                                        <li><strong>Array Build:</strong> GRCh37/hg19</li>
+                                        <li><strong>rsq Filter:</strong> 0.3</li>
+                                        <li><strong>Phasing Engine:</strong> Eagle v2.4</li>
+                                        <li><strong>Allele Frequency Check:</strong> Off</li>
+                                        <li><strong>Mode:</strong> Quality Control &amp; Imputation</li>
+                                        <li><strong>AES 256 encryption</strong> and <strong>Generate Meta-imputation file:</strong> leave unticked</li>
+                                    </ul>
+                                    <p style="margin-bottom: 0;">When the job finishes, the server emails a password for the result zips. Extract them and upload the <code>chr*.dose.vcf.gz</code> files on the processing page.</p>
+                                </div>
+                            </details>
                         </div>
 
                         <div class="info-box" style="margin-top: 2rem; padding: 1rem; background: rgba(79, 70, 229, 0.05); border-left: 3px solid var(--primary-color);">
