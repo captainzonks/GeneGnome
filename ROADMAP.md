@@ -8,7 +8,7 @@ Description: What is wrong or missing in GeneGnome today, in priority order
 Author: Matt Barham
 Created: 2026-11-26
 Modified: 2026-11-30
-Version: 1.4.0
+Version: 1.4.1
 ==============================================================================
 Document Type: Reference
 Audience: Developer, Operator
@@ -42,8 +42,6 @@ Items are in priority order. Released changes are listed in
 
 ## 4. Input validation
 
-- [ ] Confirm the GRCh37 check accepts a real 23andMe export and real
-      imputation server output
 - [ ] Report unsupported chromosomes clearly
 
 ## 5. Polygenic scores
