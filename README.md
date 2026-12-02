@@ -9,7 +9,7 @@ Description: Overview, architecture, deployment, security model, and measured
 Author: Matt Barham
 Created: 2025-11-22
 Modified: 2026-12-02
-Version: 1.7.4
+Version: 1.7.5
 ==============================================================================
 Document Type: Reference
 Audience: Developer, Operator
@@ -404,10 +404,11 @@ the other settings are the author's recollection of the form.
 
 Tick the two data-use agreement boxes to submit. GeneGnome works on GRCh37 only
 and refuses input from another build, so keep both builds on GRCh37. The
-server's rsq filter is separate from the quality threshold chosen on the
-processing page (default R² ≥ 0.9). When the job finishes, the server emails a
-password for the result zips; extract them and upload the `chr<N>.dose.vcf.gz`
-files to GeneGnome.
+server's rsq filter is the only quality cut-off that applies to your imputed
+genotypes: GeneGnome's own quality threshold (API-only, default R² ≥ 0.9) tests
+the reference panel's R², not yours, and removes nothing. When the job finishes,
+the server emails a password for the result zips; extract them and upload the
+`chr<N>.dose.vcf.gz` files to GeneGnome.
 
 ### API
 

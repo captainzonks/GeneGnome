@@ -5,7 +5,7 @@
 // Author: Matt Barham
 // Created: 2025-11-06
 // Modified: 2026-12-02
-// Version: 2.0.1
+// Version: 2.0.2
 // ==============================================================================
 
 use anyhow::{Context, Result};
@@ -142,8 +142,13 @@ pub struct OutputMetadata {
 /// Accumulated during chromosome-by-chromosome streaming with zero extra memory pressure.
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct VisualizationSummary {
+    /// Reference panel variants covered by the merge (the same for every job)
     pub total_variants: usize,
+    /// Panel variants typed in the reference panel. Not the user's genotyped count:
+    /// see `source_breakdown` for that.
     pub genotyped_variants: usize,
+    /// Panel variants imputed in the reference panel; see `source_breakdown` for the
+    /// user's own counts.
     pub imputed_variants: usize,
     pub low_quality_variants: usize,
     pub chromosomes_processed: u8,

@@ -7,8 +7,8 @@ ROADMAP.md - Known defects and planned work
 Description: What is wrong or missing in GeneGnome today, in priority order
 Author: Matt Barham
 Created: 2026-11-26
-Modified: 2026-11-30
-Version: 1.4.1
+Modified: 2026-12-02
+Version: 1.4.2
 ==============================================================================
 Document Type: Reference
 Audience: Developer, Operator
@@ -57,8 +57,8 @@ implemented.
 ## 6. Smaller defects
 
 - [ ] The web form offers no SQLite output, which the API supports
-- [ ] Genotyped and imputed variant counts reflect the reference panel's
-      `TYPED` flag, not where the user's calls came from
+- [ ] The quality threshold (API-only, default R² ≥ 0.9) tests the reference
+      panel's R², not the user's imputation R², so it never removes a variant
 - [ ] Processing progress is reported as a fixed 50% by the status endpoint
 - [ ] Output file hashes are stored as a placeholder
 - [ ] Remove the older pipeline in `app/src/processor.rs`
