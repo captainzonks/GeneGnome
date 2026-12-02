@@ -8,8 +8,8 @@ Description: Overview, architecture, deployment, security model, and measured
              performance for the GeneGnome genetic data processing platform
 Author: Matt Barham
 Created: 2025-11-22
-Modified: 2026-12-01
-Version: 1.7.3
+Modified: 2026-12-02
+Version: 1.7.4
 ==============================================================================
 Document Type: Reference
 Audience: Developer, Operator
@@ -130,7 +130,8 @@ Full policy in [PRIVACY.md](PRIVACY.md).
 - Chunked upload for files over 50MB, bypassing CDN body limits
 - Email notification with download link and password on completion
 - Job lookup: status, email resend, self-service deletion
-- Visualization dashboard: allele frequency, imputation quality, Ti/Tv ratio,
+- Visualization dashboard: allele frequency, imputation quality, the reference
+  panel's Ti/Tv ratio (a property of the panel's variants, not of your genotypes),
   heterozygosity, dosage distribution, variant types, per-chromosome counts
 
 ### Deployment

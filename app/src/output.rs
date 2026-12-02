@@ -4,8 +4,8 @@
 // Description: Generate genetic analysis results in multiple formats for web delivery
 // Author: Matt Barham
 // Created: 2025-11-06
-// Modified: 2026-11-26
-// Version: 2.0.0
+// Modified: 2026-12-02
+// Version: 2.0.1
 // ==============================================================================
 
 use anyhow::{Context, Result};
@@ -152,7 +152,9 @@ pub struct VisualizationSummary {
     pub maf_histogram: Vec<HistogramBin>,
     pub imputation_quality_histogram: Vec<HistogramBin>,
     pub source_breakdown: SourceBreakdown,
-    /// Global transition/transversion ratio (SNPs only). None if no transversions observed.
+    /// Transition/transversion ratio (SNPs only) over the reference panel's variants.
+    /// It depends on the panel's alleles, not on the user's genotypes. None if no
+    /// transversions observed.
     pub ti_tv_ratio: Option<f64>,
     /// Global heterozygosity rate for user sample (het calls / total calls)
     pub heterozygosity_rate: Option<f64>,
@@ -172,7 +174,8 @@ pub struct ChromosomeStats {
     pub transitions: usize,
     /// Transversions count for this chromosome (SNPs only)
     pub transversions: usize,
-    /// Ti/Tv ratio for this chromosome. None if no transversions.
+    /// Ti/Tv ratio of the panel's variants on this chromosome (independent of the
+    /// user's genotypes). None if no transversions.
     pub ti_tv_ratio: Option<f64>,
     /// Heterozygosity rate for user sample on this chromosome
     pub heterozygosity_rate: Option<f64>,
