@@ -143,15 +143,15 @@
                 <div class="viz-summary-grid">
                     <div class="viz-summary-card">
                         <div class="viz-summary-value" id="totalVariants">-</div>
-                        <div class="viz-summary-label">Total Variants</div>
+                        <div class="viz-summary-label" title="Variants of the reference panel covered by the merge. The same for every job, not specific to your genome">Panel Variants</div>
                     </div>
                     <div class="viz-summary-card">
                         <div class="viz-summary-value" id="genotypedVariants">-</div>
-                        <div class="viz-summary-label">Genotyped</div>
+                        <div class="viz-summary-label" title="Panel sites where your own 23andMe call was used">Genotyped</div>
                     </div>
                     <div class="viz-summary-card">
                         <div class="viz-summary-value" id="imputedVariants">-</div>
-                        <div class="viz-summary-label">Imputed</div>
+                        <div class="viz-summary-label" title="Panel sites where your genotype came from imputation">Imputed</div>
                     </div>
                     <div class="viz-summary-card">
                         <div class="viz-summary-value" id="chromosomesProcessed">-</div>
@@ -163,22 +163,22 @@
                     </div>
                     <div class="viz-summary-card">
                         <div class="viz-summary-value" id="hetRate">-</div>
-                        <div class="viz-summary-label">Heterozygosity Rate</div>
+                        <div class="viz-summary-label" title="Share of your called reference-panel sites where you are heterozygous. Not a genome-wide heterozygosity rate">Heterozygous Sites</div>
                     </div>
                     <div class="viz-summary-card">
                         <div class="viz-summary-value" id="snpCount">-</div>
-                        <div class="viz-summary-label">SNPs</div>
+                        <div class="viz-summary-label" title="SNPs among the reference panel&#39;s variants, not your genotypes">Panel SNPs</div>
                     </div>
                     <div class="viz-summary-card">
                         <div class="viz-summary-value" id="indelCount">-</div>
-                        <div class="viz-summary-label">Indels</div>
+                        <div class="viz-summary-label" title="Indels among the reference panel&#39;s variants, not your genotypes">Panel Indels</div>
                     </div>
                 </div>
 
                 <!-- Charts grid -->
                 <div class="viz-charts-grid">
                     <div class="viz-chart-card viz-chart-wide">
-                        <h3>Variants by Chromosome</h3>
+                        <h3 title="Reference panel variants per chromosome, split by whether the panel typed or imputed them. Not your own calls">Reference Panel Variants by Chromosome</h3>
                         <div class="viz-chart-container">
                             <canvas id="chromosomeChart"></canvas>
                         </div>
@@ -192,14 +192,14 @@
                     </div>
 
                     <div class="viz-chart-card">
-                        <h3>Allele Frequency Spectrum</h3>
+                        <h3 title="Allele frequencies of the reference panel&#39;s variants, not of your genotypes">Reference Panel Allele Frequency Spectrum</h3>
                         <div class="viz-chart-container">
                             <canvas id="alleleFreqChart"></canvas>
                         </div>
                     </div>
 
                     <div class="viz-chart-card">
-                        <h3>Minor Allele Frequency</h3>
+                        <h3 title="Minor allele frequencies of the reference panel&#39;s variants, not of your genotypes">Reference Panel Minor Allele Frequency</h3>
                         <div class="viz-chart-container">
                             <canvas id="mafChart"></canvas>
                         </div>
@@ -227,7 +227,7 @@
                     </div>
 
                     <div class="viz-chart-card">
-                        <h3>Variant Types</h3>
+                        <h3 title="SNPs and indels among the reference panel&#39;s variants, not your genotypes">Reference Panel Variant Types</h3>
                         <div class="viz-chart-container viz-chart-square">
                             <canvas id="variantTypeChart"></canvas>
                         </div>

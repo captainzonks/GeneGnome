@@ -4,7 +4,7 @@
 // Description: Fetches visualization data via token+password and renders charts
 // Author: Matt Barham
 // Created: 2026-04-02
-// Version: 1.2.1
+// Version: 1.2.2
 // ==============================================================================
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -134,8 +134,13 @@ function formatNumber(n) {
 
 function renderSummary(data) {
     document.getElementById('totalVariants').textContent = formatNumber(data.total_variants);
-    document.getElementById('genotypedVariants').textContent = formatNumber(data.genotyped_variants);
-    document.getElementById('imputedVariants').textContent = formatNumber(data.imputed_variants);
+    // The user's own counts; data.genotyped_variants and data.imputed_variants
+    // count the reference panel's typed flag, which is not the user's data
+    const src = data.source_breakdown;
+    document.getElementById('genotypedVariants').textContent =
+        formatNumber(src ? src.genotyped : data.genotyped_variants);
+    document.getElementById('imputedVariants').textContent =
+        formatNumber(src ? src.imputed + (src.imputed_low_quality || 0) : data.imputed_variants);
     document.getElementById('chromosomesProcessed').textContent = data.chromosomes_processed;
 
     document.getElementById('tiTvRatio').textContent =
@@ -213,12 +218,12 @@ function createChromosomeChart(c) {
             labels,
             datasets: [
                 {
-                    label: 'Genotyped',
+                    label: 'Typed in panel',
                     data: chrData.map(d => d.genotyped),
                     backgroundColor: c.primary,
                 },
                 {
-                    label: 'Imputed',
+                    label: 'Imputed in panel',
                     data: chrData.map(d => d.imputed),
                     backgroundColor: c.secondary,
                 },
