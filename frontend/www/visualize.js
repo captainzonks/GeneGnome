@@ -4,7 +4,7 @@
 // Description: Fetches visualization data via token+password and renders charts
 // Author: Matt Barham
 // Created: 2026-04-02
-// Version: 1.2.0
+// Version: 1.2.1
 // ==============================================================================
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -326,7 +326,7 @@ function createTiTvChart(c) {
             labels,
             datasets: [
                 {
-                    label: 'Ti/Tv Ratio',
+                    label: 'Panel Ti/Tv Ratio',
                     data: chrData.map(d => d.ti_tv_ratio),
                     backgroundColor: c.primary,
                     yAxisID: 'y',
@@ -363,7 +363,7 @@ function createTiTvChart(c) {
                 y: {
                     type: 'linear',
                     position: 'left',
-                    title: { display: true, text: 'Ti/Tv Ratio', color: c.textMuted },
+                    title: { display: true, text: 'Panel Ti/Tv Ratio', color: c.textMuted },
                     ticks: { color: c.textMuted },
                     grid: { color: c.grid },
                 },
