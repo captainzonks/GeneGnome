@@ -8,8 +8,8 @@ Description: Overview, architecture, deployment, security model, and measured
              performance for the GeneGnome genetic data processing platform
 Author: Matt Barham
 Created: 2025-11-22
-Modified: 2026-12-02
-Version: 1.7.5
+Modified: 2026-12-03
+Version: 1.7.6
 ==============================================================================
 Document Type: Reference
 Audience: Developer, Operator
@@ -133,6 +133,9 @@ Full policy in [PRIVACY.md](PRIVACY.md).
 - Visualization dashboard: allele frequency, imputation quality, the reference
   panel's Ti/Tv ratio (a property of the panel's variants, not of your genotypes),
   heterozygosity, dosage distribution, variant types, per-chromosome counts
+- Variant review page: your genotype at 17 positions beside sourced cards on
+  seven traits and four health topics, health results hidden until you ask;
+  looked up in your own files, so positions the panel lacks are covered
 
 ### Deployment
 
@@ -374,7 +377,7 @@ size limits and retention, per-container memory and CPU limits.
 4. **Receive email** — download link and password on completion
 5. **Download** — a ZIP containing the formats you selected (Parquet, VCF,
    SQLite), plus `pgs_scores.csv` if you uploaded scores
-6. **Explore** — visualization dashboard for the processed job
+6. **Explore** — visualization dashboard for the processed job, with a variant review page
 7. **Manage** — look up jobs, resend email, or delete data
 
 **On the download ZIP:** the archive is written with

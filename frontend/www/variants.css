@@ -1,0 +1,64 @@
+/* ============================================================================
+   variants.css - Variant Review Page Styles
+   Description: Outline and card layout; colours come from the theme variables
+   Author: Matt Barham
+   Created: 2026-12-03
+   Modified: 2026-12-03
+   Version: 1.0.0
+   ============================================================================ */
+
+.variants-container { max-width: 1200px; }
+
+.review-notice {
+    border-left: 4px solid var(--warning-color, #ddb96d);
+    padding: 0.5rem 1rem;
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+}
+
+.review-layout {
+    display: grid;
+    grid-template-columns: 16rem minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.review-outline,
+.review-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+
+.review-outline { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow: auto; }
+.review-outline ul { list-style: none; padding: 0; margin: 0.25rem 0 1rem; }
+.review-outline a { display: block; padding: 0.4rem 0.6rem; border-radius: 6px; color: var(--text-color); text-decoration: none; }
+.review-outline a:hover,
+.review-outline a[aria-current] { background: var(--bg-color); color: var(--primary-color); }
+
+.review-card { overflow-wrap: anywhere; line-height: 1.6; }
+.review-card h3 { margin: 1.5rem 0 0.5rem; }
+.review-card ul, .review-card ol { padding-left: 1.25rem; }
+.review-card a { color: var(--primary-color); }
+.review-card table { width: 100%; border-collapse: collapse; }
+.review-card th,
+.review-card td { border: 1px solid var(--border-color); padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+.review-card th { font-weight: 600; width: 45%; }
+.review-card tr.own { outline: 2px solid var(--primary-color); outline-offset: -2px; }
+.review-card blockquote { border-left: 4px solid var(--primary-color); margin: 1rem 0; padding: 0.25rem 1rem; }
+.review-card .muted, .review-card figcaption, .review-card summary { color: var(--text-muted); font-size: 0.875rem; font-weight: 400; }
+
+.tag { margin-left: 0.5rem; padding: 0.1rem 0.5rem; border-radius: 999px; background: var(--primary-color); color: #fff; font-size: 0.75rem; }
+.your-result { border: 2px solid var(--primary-color); border-radius: 10px; padding: 0.75rem 1rem; margin: 1rem 0; }
+.your-result h3 { margin-top: 0; }
+.statistics { background: var(--bg-color); border-radius: 10px; padding: 0.5rem; }
+.figures { display: flex; flex-wrap: wrap; gap: 1rem; }
+.figures figure { flex: 1 1 16rem; margin: 0; }
+.figures img { max-width: 100%; max-height: 20rem; background: #fff; border-radius: 8px; }
+.sources { font-size: 0.875rem; }
+
+@media (max-width: 760px) {
+    .review-layout { grid-template-columns: minmax(0, 1fr); }
+    .review-outline { position: static; max-height: 16rem; }
+}

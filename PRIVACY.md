@@ -1,6 +1,6 @@
 # GeneGnome Privacy Policy
 
-**Last updated:** September 27, 2026
+**Last updated:** December 3, 2026
 
 GeneGnome is an open-source genetic data processing platform. This policy explains how your data is handled when you use the service.
 
@@ -17,6 +17,7 @@ When you submit a processing job, we temporarily store:
 - **Your uploaded files** (23andMe raw data, imputed VCF files)
 - **Your email address** (used solely to send the download link)
 - **Job metadata** (job ID, status, timestamps)
+- **Results shown on the web pages**: summary statistics for the dashboard, and your genotypes at the 17 positions listed on the variant review page, some of which are health related (including APOE). These are kept in the job database, which is on the encrypted volume, and are shown only after you enter your download password
 
 We do **not** store your name, account information, IP address logs, or any other personal identifiers beyond your email address.
 
@@ -49,6 +50,7 @@ The job queue and database run on **isolated networks** with no internet access.
 | Uploaded input files | Securely wiped immediately after processing |
 | Processed results (ZIP) | **24 hours** from job completion, then permanently deleted |
 | Job metadata (ID, status, timestamps) | Deleted with the job |
+| Dashboard statistics and variant review genotypes | Deleted with the job |
 | Email address | Deleted with the job |
 | Recovery code hashes | Deleted with the job (CASCADE) |
 

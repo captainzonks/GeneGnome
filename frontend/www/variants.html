@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<!--
+==============================================================================
+variants.html - Variant Review Page
+==============================================================================
+Description: Outline of selected variants with a sourced card and the user's call
+Author: Matt Barham
+Created: 2026-12-03
+Modified: 2026-12-03
+Version: 1.0.0
+==============================================================================
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variant Review - GeneGnome</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="images/favicon/site.webmanifest">
+    <link rel="stylesheet" href="style.css?v=20260403c">
+    <link rel="stylesheet" href="process.css?v=20260403">
+    <link rel="stylesheet" href="variants.css?v=20261203">
+</head>
+<body>
+    <div class="container variants-container">
+        <header>
+            <div class="header-content">
+                <div class="header-text">
+                    <div class="header-title-row">
+                        <a href="home.html" class="header-logo">
+                            <img src="images/genegnome_light.svg" alt="GeneGnome" class="logo logo-light">
+                            <img src="images/genegnome_dark.svg" alt="GeneGnome" class="logo logo-dark">
+                        </a>
+                        <h1>GeneGnome</h1>
+                    </div>
+                    <p class="subtitle">Variant Review</p>
+                    <nav class="header-nav">
+                        <a href="home.html">Home</a>
+                        <span class="nav-sep">|</span>
+                        <a href="process.html">Processor</a>
+                        <span class="nav-sep">|</span>
+                        <a href="jobs.html">Job Lookup</a>
+                        <span class="nav-sep">|</span>
+                        <a href="vcf-generator.html">VCF Generator</a>
+                    </nav>
+                </div>
+                <div class="theme-controls">
+                    <button id="darkModeToggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+                        <span class="icon-sun">☀️</span>
+                        <span class="icon-moon">🌙</span>
+                    </button>
+                    <div class="theme-selector-dropdown">
+                        <button id="themeSelectorButton" class="theme-selector-button" aria-label="Select color theme">
+                            🎨 Theme
+                        </button>
+                        <div id="themeSelectorMenu" class="theme-selector-menu">
+                            <div class="theme-selector-option active" data-theme="earth">
+                                <div class="theme-color-preview">
+                                    <div class="theme-color-swatch" style="background-color: #c1744a;"></div>
+                                    <div class="theme-color-swatch" style="background-color: #7a8450;"></div>
+                                    <div class="theme-color-swatch" style="background-color: #f5ede3;"></div>
+                                </div>
+                                <span class="theme-selector-label">Earth</span>
+                            </div>
+                            <div class="theme-selector-option" data-theme="medical">
+                                <div class="theme-color-preview">
+                                    <div class="theme-color-swatch" style="background-color: #4a90c1;"></div>
+                                    <div class="theme-color-swatch" style="background-color: #5078a0;"></div>
+                                    <div class="theme-color-swatch" style="background-color: #e8f2f7;"></div>
+                                </div>
+                                <span class="theme-selector-label">Medical</span>
+                            </div>
+                            <div class="theme-selector-option" data-theme="sunshine">
+                                <div class="theme-color-preview">
+                                    <div class="theme-color-swatch" style="background-color: #e8a844;"></div>
+                                    <div class="theme-color-swatch" style="background-color: #d47a3a;"></div>
+                                    <div class="theme-color-swatch" style="background-color: #fef9ed;"></div>
+                                </div>
+                                <span class="theme-selector-label">Sunshine</span>
+                            </div>
+                            <div class="theme-selector-option" data-theme="spring">
+                                <div class="theme-color-preview">
+                                    <div class="theme-color-swatch" style="background-color: #6ba84a;"></div>
+                                    <div class="theme-color-swatch" style="background-color: #78a85f;"></div>
+                                    <div class="theme-color-swatch" style="background-color: #f0f7ed;"></div>
+                                </div>
+                                <span class="theme-selector-label">Spring</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div id="errorState" class="status-card error-state" style="display: none;">
+                <h3>Error</h3>
+                <p id="errorMessage"></p>
+                <a href="/process" class="btn btn-primary">Return to Processor</a>
+            </div>
+
+            <div id="authForm" class="download-card">
+                <div class="download-card-header">
+                    <h2>Variant Review</h2>
+                    <p>Enter your download password to see selected variants from your files</p>
+                </div>
+                <form id="passwordForm" class="download-card-form">
+                    <div id="jobIdGroup" class="form-group" style="display: none;">
+                        <label for="jobIdInput">Job ID</label>
+                        <input type="text" id="jobIdInput" name="job_id" spellcheck="false" autocomplete="off"
+                               placeholder="e.g. a1b2c3d4-e5f6-7890-abcd-ef1234567890">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required autocomplete="off"
+                               placeholder="Enter password from email">
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="authBtn">View Variants</button>
+                </form>
+            </div>
+
+            <div id="review" style="display: none;">
+                <p class="review-notice">Educational information, not a diagnosis or medical advice. Consumer genotyping can be wrong: confirm anything that matters with a clinical test and a qualified professional.</p>
+                <p id="oldJobNotice" class="review-notice" style="display: none;">This job was processed before the variant review existed, so the cards below show no personal results.</p>
+                <div class="review-layout">
+                    <nav id="outline" class="review-outline" aria-label="Variants"></nav>
+                    <article id="card" class="review-card" aria-live="polite"></article>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p><a href="https://github.com/captainzonks/GeneGnome" target="_blank">GeneGnome</a> |
+               <a href="home.html">Home</a> |
+               <a href="https://github.com/captainzonks/GeneGnome/blob/main/PRIVACY.md" target="_blank">Privacy Policy</a></p>
+            <p style="margin-top: 0.5rem; font-size: 0.875rem;">
+                Secure processing with automatic 24-hour data deletion |
+                <a href="https://github.com/captainzonks/GeneGnome" target="_blank">View Source →</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="darkmode.js?v=20260403"></script>
+    <script src="themes.js?v=20260403"></script>
+    <script src="variants.js?v=20261203"></script>
+</body>
+</html>
