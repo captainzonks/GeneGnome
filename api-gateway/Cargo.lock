@@ -742,7 +742,7 @@ dependencies = [
 
 [[package]]
 name = "genetics-api-gateway"
-version = "1.8.3"
+version = "1.9.0"
 dependencies = [
  "anyhow",
  "argon2",
