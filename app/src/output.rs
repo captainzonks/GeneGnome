@@ -4,10 +4,11 @@
 // Description: Generate genetic analysis results in multiple formats for web delivery
 // Author: Matt Barham
 // Created: 2025-11-06
-// Modified: 2026-12-02
-// Version: 2.0.2
+// Modified: 2026-12-03
+// Version: 2.1.0
 // ==============================================================================
 
+use crate::variant_review::VariantCall;
 use anyhow::{Context, Result};
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
@@ -167,6 +168,10 @@ pub struct VisualizationSummary {
     pub dosage_distribution: DosageDistribution,
     /// SNP vs indel counts (SNP = single-base ref AND alt)
     pub variant_types: VariantTypeCounts,
+    /// The user's genotypes at the variant review positions. Filled by the
+    /// worker from the uploaded files; empty for jobs processed before it existed.
+    #[serde(default)]
+    pub variant_calls: Vec<VariantCall>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -2698,6 +2703,7 @@ impl OutputGenerator {
                 snps: state.snp_count,
                 indels: state.indel_count,
             },
+            variant_calls: Vec::new(),
         };
 
         Ok((result, viz_summary))

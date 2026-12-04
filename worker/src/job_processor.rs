@@ -4,8 +4,8 @@
 // Description: Execute genetics processor on uploaded files
 // Author: Matt Barham
 // Created: 2025-11-06
-// Modified: 2026-11-30
-// Version: 1.3.0
+// Modified: 2026-12-03
+// Version: 1.4.0
 // ==============================================================================
 
 use anyhow::{Context, Result};
@@ -27,6 +27,7 @@ use genetics_processor::parsers::{
     vcf::{VCFParser, VCFRecord},
 };
 use genetics_processor::reference_panel::ReferencePanelReader;
+use genetics_processor::variant_review::review_calls;
 
 use crate::db;
 use crate::queue::{JobQueue, OutputFormat, QualityThreshold};
@@ -233,7 +234,7 @@ impl JobProcessor {
             "Starting streaming multi-sample processing (51 samples × 22 autosomes)",
         )
         .await?;
-        let (output_paths, viz_summary) = self
+        let (output_paths, mut viz_summary) = self
             .merge_and_stream_chromosomes(
                 &genome_data,
                 &vcf_data,
@@ -246,6 +247,10 @@ impl JobProcessor {
             "Streaming processing complete: {} output files generated",
             output_paths.len()
         );
+
+        // The variant review page reads the user's own files, so it also covers
+        // positions the reference panel lacks
+        viz_summary.variant_calls = review_calls(&genome_data, &vcf_data);
 
         // Step 8: Record file metadata in database
         self.publish_progress(95.0, "Recording output metadata")

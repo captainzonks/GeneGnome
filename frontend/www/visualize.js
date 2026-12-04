@@ -4,7 +4,7 @@
 // Description: Fetches visualization data via token+password and renders charts
 // Author: Matt Barham
 // Created: 2026-04-02
-// Version: 1.2.2
+// Version: 1.3.0
 // ==============================================================================
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -104,6 +104,10 @@ async function handleAuth(event) {
 
         renderSummary(vizData);
         initializeCharts();
+
+        document.getElementById('variantsLink').href = window.vizToken
+            ? `/variants?token=${encodeURIComponent(window.vizToken)}`
+            : `/variants?job=${encodeURIComponent(window.vizJobId)}`;
 
         // Set up download link (only if we have a token)
         const downloadLink = document.getElementById('downloadLink');

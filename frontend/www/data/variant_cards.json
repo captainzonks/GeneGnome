@@ -1,0 +1,3321 @@
+{
+ "version": "1.0.0",
+ "created": "2026-12-03",
+ "modified": "2026-12-03",
+ "cards": [
+  {
+   "id": "lct",
+   "title": "Lactase persistence (digesting milk sugar as an adult)",
+   "category": "trait",
+   "gene": "MCM6 (enhancer that controls LCT)",
+   "variants": [
+    {
+     "rsid": "rs4988235",
+     "chromosome": "2",
+     "position_grch37": 136608646,
+     "ref": "G",
+     "alt": "A",
+     "strand": "forward"
+    }
+   ],
+   "summary": [
+    {
+     "text": "In about two-thirds of people, production of lactase, the enzyme that digests the milk sugar lactose, falls sharply after weaning, while others keep high levels throughout life.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "rs4988235, often written -13910C>T, sits in an enhancer inside the neighbouring MCM6 gene that regulates the lactase gene LCT.",
+     "sources": [
+      "s2",
+      "s1"
+     ]
+    },
+    {
+     "text": "The persistence allele is thought to keep LCT switched on by changing how transcription factors such as Oct-1 bind the enhancer, and probably by preventing age-related DNA methylation there.",
+     "sources": [
+      "s2",
+      "s1"
+     ]
+    }
+   ],
+   "genotypes": [
+    {
+     "alleles": "GG (forward strand; written CC in many papers)",
+     "effect": "No copy of this persistence allele; typically associated with lactase non-persistence, although other variants can confer persistence.",
+     "sources": [
+      "s3",
+      "s2",
+      "s6"
+     ],
+     "match": {
+      "rs4988235": "GG"
+     }
+    },
+    {
+     "alleles": "AG (forward strand; written CT)",
+     "effect": "One copy; lactase persistence is generally expected because the trait is dominant.",
+     "sources": [
+      "s1",
+      "s6"
+     ],
+     "match": {
+      "rs4988235": "GA"
+     }
+    },
+    {
+     "alleles": "AA (forward strand; written TT)",
+     "effect": "Two copies; associated with lactase persistence.",
+     "sources": [
+      "s3",
+      "s1",
+      "s6"
+     ],
+     "match": {
+      "rs4988235": "AA"
+     }
+    }
+   ],
+   "statistics": [
+    {
+     "label": "Share of humankind with lactase non-persistence",
+     "value": "approximately two-thirds",
+     "population": "Worldwide",
+     "source": "s1",
+     "evidence": "approximately two-thirds of humankind"
+    },
+    {
+     "label": "Extra milk intake with lactase persistence",
+     "value": "41 g/day (95% CI 26 to 56)",
+     "population": "Meta-analysis, six studies",
+     "source": "s4",
+     "evidence": "lactase persistence was associated with higher milk consumption (mean difference of 41 g/day, 95% CI 26 to 56, p<0.01 [six studies])"
+    },
+    {
+     "label": "Body mass index difference in adults with lactase persistence",
+     "value": "0.22 kg/m2 higher (95% CI 0.15 to 0.30)",
+     "population": "Adults, meta-analysis of 19 studies",
+     "source": "s4",
+     "evidence": "among adults, lactase persistence individuals had a higher body mass index (mean difference 0.22 kg/m², 95% CI 0.15 to 0.30"
+    },
+    {
+     "label": "Odds of overweight or obesity with lactase persistence",
+     "value": "OR 1.09 (95% CI 1.02 to 1.17)",
+     "population": "Meta-analysis including a Brazilian birth cohort",
+     "source": "s5",
+     "evidence": "higher odds of overweight-obesity [1.09 (95% CI: 1.02; 1.17)]"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "The −13910*T variant is absent in many lactase‐persistent individuals worldwide, particularly in Africa",
+     "source": "s2"
+    }
+   ],
+   "caveats": [
+    {
+     "text": "This is only one of several variants linked to lactase persistence, so a GG result does not rule persistence out, especially with African or Middle Eastern ancestry.",
+     "sources": [
+      "s2",
+      "s1"
+     ]
+    },
+    {
+     "text": "Some populations with substantial lactase persistence, such as the Hadza and Wolof, were reported to lack the known persistence variants.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Lactase non-persistence is not the same as symptoms: how much discomfort undigested lactose causes also depends on gut bacteria, among other things.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Many papers report this variant as C/T on the opposite strand; on the GRCh37 forward strand it is G/A, with A the persistence allele.",
+     "sources": [
+      "s6",
+      "s3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "type": "review",
+     "authors": "Anguita-Ruiz A, Aguilera CM, Gil Á.",
+     "title": "Genetics of Lactose Intolerance: An Updated Review and Online Interactive World Maps of Phenotype and Genotype Frequencies.",
+     "journal": "Nutrients",
+     "year": 2020,
+     "pmid": "32899182",
+     "pmcid": "PMC7551416",
+     "doi": "10.3390/nu12092689",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32899182/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s2",
+     "type": "review",
+     "authors": "Cohen CE, Swallow DM, Walker C.",
+     "title": "The molecular basis of lactase persistence: Linking genetics and epigenetics.",
+     "journal": "Annals of human genetics",
+     "year": 2025,
+     "pmid": "39171584",
+     "pmcid": "PMC12336946",
+     "doi": "10.1111/ahg.12575",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39171584/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s3",
+     "type": "study",
+     "authors": "Enattah NS, Sahi T, Savilahti E, Terwilliger JD, Peltonen L, Järvelä I.",
+     "title": "Identification of a variant associated with adult-type hypolactasia.",
+     "journal": "Nature genetics",
+     "year": 2002,
+     "pmid": "11788828",
+     "pmcid": null,
+     "doi": "10.1038/ng826",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11788828/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s4",
+     "type": "meta-analysis",
+     "authors": "Phengsalae K, Rattanasiri S, Getsuwan S, Siwarom S, Tanpowpong P.",
+     "title": "Meta-analysis of lactase phenotypes on obesity, metabolic syndrome and milk consumption.",
+     "journal": "BMJ nutrition, prevention & health",
+     "year": 2026,
+     "pmid": "42540115",
+     "pmcid": "PMC13425119",
+     "doi": "10.1136/bmjnph-2025-001254",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42540115/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s5",
+     "type": "meta-analysis",
+     "authors": "Hartwig FP, Horta BL, Smith GD, de Mola CL, Victora CG.",
+     "title": "Association of lactase persistence genotype with milk consumption, obesity and blood pressure: a Mendelian randomization study in the 1982 Pelotas (Brazil) Birth Cohort, with a systematic review and meta-analysis.",
+     "journal": "International journal of epidemiology",
+     "year": 2016,
+     "pmid": "27170764",
+     "pmcid": "PMC5100608",
+     "doi": "10.1093/ije/dyw074",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27170764/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s6",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation record rs4988235",
+     "journal": null,
+     "year": null,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/variation/human/rs4988235?content-type=application/json",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/variants/lct/alpha_lactose_from_xtal_3d_balls.png",
+     "commons_title": "File:Alpha-lactose-from-xtal-3D-balls.png",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Alpha-lactose-from-xtal-3D-balls.png",
+     "author": "Ben Mills",
+     "license": "Public domain",
+     "license_url": "",
+     "caption": "Ball-and-stick model of alpha-lactose, the milk sugar that lactase splits into glucose and galactose.",
+     "kind": "molecule"
+    }
+   ]
+  },
+  {
+   "id": "aldh2",
+   "title": "Alcohol flush reaction (ALDH2*2)",
+   "category": "trait",
+   "gene": "ALDH2",
+   "variants": [
+    {
+     "rsid": "rs671",
+     "chromosome": "12",
+     "position_grch37": 112241766,
+     "ref": "G",
+     "alt": "A",
+     "strand": "forward"
+    }
+   ],
+   "summary": [
+    {
+     "text": "ALDH2 is the mitochondrial enzyme that clears acetaldehyde, a toxic product formed when the body breaks down alcohol.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "The A allele (ALDH2*2) reduces enzyme activity and speeds up enzyme breakdown, and it has this effect even when only one copy is present.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "Carriers commonly flush when they drink, and the variant is concentrated in East Asian populations.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Carriers who drink regularly have a higher risk of some cancers, notably of the oesophagus and of the head and neck; this is a raised risk, not a certainty.",
+     "sources": [
+      "s3",
+      "s1",
+      "s5"
+     ]
+    }
+   ],
+   "genotypes": [
+    {
+     "alleles": "GG (forward strand)",
+     "effect": "Two copies of the typical allele; no ALDH2*2-related enzyme deficiency from this variant.",
+     "sources": [
+      "s1",
+      "s6"
+     ],
+     "match": {
+      "rs671": "GG"
+     }
+    },
+    {
+     "alleles": "AG (forward strand)",
+     "effect": "One ALDH2*2 copy; reduced enzyme activity, flushing is common, and drinking carries higher risk of some cancers than for GG drinkers.",
+     "sources": [
+      "s2",
+      "s3",
+      "s6"
+     ],
+     "match": {
+      "rs671": "GA"
+     }
+    },
+    {
+     "alleles": "AA (forward strand)",
+     "effect": "Two ALDH2*2 copies; enzyme deficiency. Few people with this genotype drink much.",
+     "sources": [
+      "s2",
+      "s3",
+      "s6"
+     ],
+     "match": {
+      "rs671": "AA"
+     }
+    }
+   ],
+   "statistics": [
+    {
+     "label": "Estimated number of people with the ALDH2*2 allele",
+     "value": "540 million (about 8% of the world population)",
+     "population": "Mainly East Asians",
+     "source": "s1",
+     "evidence": "affects an estimated 540 million East Asians, or 8% of the world population"
+    },
+    {
+     "label": "Flushing-type symptoms linked to ALDH2 deficiency in an early study",
+     "value": "nearly 43%",
+     "population": "Japanese study cohort (Harada 1981, as reported in the review)",
+     "source": "s1",
+     "evidence": "presenting in nearly 43% of the Japanese cohort of his study"
+    },
+    {
+     "label": "Total cancer hazard ratio in men drinking at least 280 g alcohol per week",
+     "value": "GG 1.27 (1.17-1.39); AG 2.40 (1.98-2.92); reference: GG drinkers under 280 g/week",
+     "population": "Male current regular drinkers, China Kadoorie Biobank",
+     "source": "s3",
+     "evidence": "1.27 (1.17‐1.39) for GG and 2.40 (1.98‐2.92) for AG drinkers consuming at least 280 g/wk"
+    },
+    {
+     "label": "Allele frequency of rs671 A",
+     "value": "0.21",
+     "population": "150,722 Chinese adults from 10 areas",
+     "source": "s3",
+     "evidence": "the A-allele frequency was 0.21 for ALDH2-rs671"
+    },
+    {
+     "label": "Enzyme half-life in cultured cells",
+     "value": "at least 22 h typical enzyme; 13 h when both subunit types are expressed",
+     "population": "HeLa cell lines (laboratory study)",
+     "source": "s2",
+     "evidence": "ALDH2E enzyme was very stable, with a half-life of at least 22 h. ALDH2K enzyme had an enzyme half-life of only 14 h. In cells expressing both subunits, most of the subunits assemble as heterotetramers, and these enzymes had a half-life of 13 h"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "Many heterozygous ALDH2 variant carriers have developed tolerance to the acetaldehyde-induced flushing response and become habitual heavy drinkers.",
+     "source": "s1"
+    }
+   ],
+   "caveats": [
+    {
+     "text": "Because carriers tend to drink less, comparisons that ignore drinking can show lower cancer rates in carriers; the added risk appears among those who drink.",
+     "sources": [
+      "s3",
+      "s1"
+     ]
+    },
+    {
+     "text": "Risk is not certainty: these are group averages, mostly from East Asian men, and few women in the large Chinese cohort drank regularly.",
+     "sources": [
+      "s3"
+     ]
+    },
+    {
+     "text": "Other, less common ALDH2 variants found in other ancestries can also reduce enzyme activity and are not captured by rs671.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Flushing can have causes other than this variant, and its absence does not make drinking risk-free.",
+     "sources": [
+      "s1",
+      "s5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "type": "review",
+     "authors": "Chen CH, Kraemer BR, Mochly-Rosen D.",
+     "title": "ALDH2 variance in disease and populations.",
+     "journal": "Disease models & mechanisms",
+     "year": 2022,
+     "pmid": "35749303",
+     "pmcid": "PMC9235878",
+     "doi": "10.1242/dmm.049601",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35749303/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s2",
+     "type": "study",
+     "authors": "Xiao Q, Weiner H, Crabb DW.",
+     "title": "The mutation in the mitochondrial aldehyde dehydrogenase (ALDH2) gene responsible for alcohol-induced flushing increases turnover of the enzyme tetramers in a dominant fashion.",
+     "journal": "The Journal of clinical investigation",
+     "year": 1996,
+     "pmid": "8903321",
+     "pmcid": "PMC507646",
+     "doi": "10.1172/jci119007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8903321/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s3",
+     "type": "study",
+     "authors": "Im PK, Yang L, Kartsonaki C, Chen Y, Guo Y, Du H, Lin K, Kerosi R, Hacker A, Liu J, Yu C, Lv J, Walters RG, Li L, Chen Z, Millwood IY, China Kadoorie Biobank (CKB) Collaborative Group.",
+     "title": "Alcohol metabolism genes and risks of site-specific cancers in Chinese adults: An 11-year prospective study.",
+     "journal": "International journal of cancer",
+     "year": 2022,
+     "pmid": "35048370",
+     "pmcid": "PMC7612513",
+     "doi": "10.1002/ijc.33917",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35048370/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s4",
+     "type": "meta-analysis",
+     "authors": "Ng CS, Ong XJ, Au M, Lau YH, Kwok HHY, Quan J.",
+     "title": "ALDH2 polymorphism, alcohol intake and the attributable burden of cancer in East Asia: systematic review, meta-analysis, and modeling study.",
+     "journal": "Annals of epidemiology",
+     "year": 2023,
+     "pmid": "37268241",
+     "pmcid": null,
+     "doi": "10.1016/j.annepidem.2023.05.013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37268241/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s5",
+     "type": "review",
+     "authors": "Chang JS, Hsiao JR, Chen CH.",
+     "title": "ALDH2 polymorphism and alcohol-related cancers in Asians: a public health perspective.",
+     "journal": "Journal of biomedical science",
+     "year": 2017,
+     "pmid": "28253921",
+     "pmcid": "PMC5335829",
+     "doi": "10.1186/s12929-017-0327-y",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28253921/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s6",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation record rs671",
+     "journal": null,
+     "year": null,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/variation/human/rs671?content-type=application/json",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/variants/aldh2/aldh2_1cw3.png",
+     "commons_title": "File:ALDH2 1CW3.png",
+     "page_url": "https://commons.wikimedia.org/wiki/File:ALDH2_1CW3.png",
+     "author": "Not named on the Commons file page (listed as \"own work\")",
+     "license": "Public domain",
+     "license_url": "",
+     "caption": "Surface model of human mitochondrial ALDH2 with bound NAD, from PDB entry 1CW3. Eight chains (two four-part enzymes) are shown in different colours.",
+     "kind": "molecule"
+    }
+   ]
+  },
+  {
+   "id": "actn3",
+   "title": "ACTN3 R577X (the \"sprint gene\" variant)",
+   "category": "trait",
+   "gene": "ACTN3",
+   "variants": [
+    {
+     "rsid": "rs1815739",
+     "chromosome": "11",
+     "position_grch37": 66328095,
+     "ref": "T",
+     "alt": "C",
+     "strand": "forward"
+    }
+   ],
+   "summary": [
+    {
+     "text": "ACTN3 encodes alpha-actinin-3, a muscle protein found specifically in the fast-twitch fibres used for quick, forceful movements.",
+     "sources": [
+      "s4"
+     ]
+    },
+    {
+     "text": "The T allele (called X) creates a stop signal, and people with two copies make no alpha-actinin-3.",
+     "sources": [
+      "s3",
+      "s6",
+      "s4"
+     ]
+    },
+    {
+     "text": "Lacking the protein does not cause disease, probably because the related protein alpha-actinin-2 compensates.",
+     "sources": [
+      "s3",
+      "s4"
+     ]
+    },
+    {
+     "text": "The RR genotype is somewhat more common among elite power athletes than among non-athletes, but people of all three genotypes are found among such athletes.",
+     "sources": [
+      "s1"
+     ]
+    }
+   ],
+   "genotypes": [
+    {
+     "alleles": "CC (forward strand; RR)",
+     "effect": "Makes alpha-actinin-3; slightly over-represented among power athletes and associated with some strength and jump measures.",
+     "sources": [
+      "s1",
+      "s2",
+      "s6"
+     ],
+     "match": {
+      "rs1815739": "CC"
+     }
+    },
+    {
+     "alleles": "CT (forward strand; RX)",
+     "effect": "Makes alpha-actinin-3; the most common genotype among power athletes in the pooled analysis.",
+     "sources": [
+      "s1",
+      "s3",
+      "s6"
+     ],
+     "match": {
+      "rs1815739": "TC"
+     }
+    },
+    {
+     "alleles": "TT (forward strand; XX)",
+     "effect": "No alpha-actinin-3 in muscle; not a disease. Less frequent among power athletes than among controls.",
+     "sources": [
+      "s1",
+      "s3",
+      "s6"
+     ],
+     "match": {
+      "rs1815739": "TT"
+     }
+    }
+   ],
+   "statistics": [
+    {
+     "label": "People with no alpha-actinin-3 (XX)",
+     "value": "18%",
+     "population": "Healthy white individuals",
+     "source": "s4",
+     "evidence": "absent in 18% of healthy white individuals"
+    },
+    {
+     "label": "Odds of RR genotype, power athletes versus non-athletes",
+     "value": "OR 1.48 (95% CI 1.25-1.75)",
+     "population": "Meta-analysis, 25 studies, 13 countries",
+     "source": "s1",
+     "evidence": "the frequency of the RR genotype was higher in power athletes than in non-athletes (OR 1.48; 95% CI 1.25-1.75"
+    },
+    {
+     "label": "Odds of XX genotype, power athletes versus controls",
+     "value": "OR 0.73 (95% CI 0.64-0.84)",
+     "population": "Same meta-analysis",
+     "source": "s1",
+     "evidence": "The XX genotype was lower in power athletes than in controls (OR 0.73; 95% CI 0.64-0.84"
+    },
+    {
+     "label": "Studies pooled on muscle strength and power measures",
+     "value": "53 articles",
+     "population": "Healthy participants",
+     "source": "s2",
+     "evidence": "Fifty-three articles were included in the meta-analysis"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "α-actinin-3 deficiency in the muscle does not result in any disease.",
+     "source": "s3"
+    },
+    {
+     "text": "genotyping should not be used to select those athletes who could have a higher probability of becoming elite for either power or endurance sports",
+     "source": "s1"
+    }
+   ],
+   "caveats": [
+    {
+     "text": "This single variant cannot predict athletic talent; training, other genes and many other factors matter.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "A suggested endurance benefit of the XX genotype still needs confirmation in humans.",
+     "sources": [
+      "s3"
+     ]
+    },
+    {
+     "text": "Associations with muscle function were significant for only some measures and may be stronger in men.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "How to read the athlete data has been debated in a published exchange of letters.",
+     "sources": [
+      "s5"
+     ]
+    },
+    {
+     "text": "On the GRCh37 forward strand the reference base at this position is T (the X allele), so \"reference\" does not mean the R version.",
+     "sources": [
+      "s6"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "type": "meta-analysis",
+     "authors": "El Ouali EM, Barthelemy B, Del Coso J, Hackney AC, Laher I, Govindasamy K, Mesfioui A, Granacher U, Zouhal H.",
+     "title": "A Systematic Review and Meta-analysis of the Association Between ACTN3 R577X Genotypes and Performance in Endurance Versus Power Athletes and Non-athletes.",
+     "journal": "Sports medicine - open",
+     "year": 2024,
+     "pmid": "38609671",
+     "pmcid": "PMC11014841",
+     "doi": "10.1186/s40798-024-00711-x",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38609671/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s2",
+     "type": "meta-analysis",
+     "authors": "Kamiya-Saito M, Zempo H, de Almeida KY, Homma H, Mochizuki Y, Deguchi M, Kozuma A, Tashiro S, Kikuchi N.",
+     "title": "Association of the ACTN3 Genotype with Muscle Function: A Systematic Review and Meta-analysis.",
+     "journal": "International journal of sports medicine",
+     "year": 2026,
+     "pmid": "41740948",
+     "pmcid": null,
+     "doi": "10.1055/a-2799-1026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41740948/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s3",
+     "type": "review",
+     "authors": "Del Coso J, Hiam D, Houweling P, Pérez LM, Eynon N, Lucía A.",
+     "title": "More than a 'speed gene': ACTN3 R577X genotype, trainability, muscle damage, and the risk for injuries.",
+     "journal": "European journal of applied physiology",
+     "year": 2019,
+     "pmid": "30327870",
+     "pmcid": null,
+     "doi": "10.1007/s00421-018-4010-0",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30327870/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s4",
+     "type": "study",
+     "authors": "Yang N, MacArthur DG, Gulbin JP, Hahn AG, Beggs AH, Easteal S, North K.",
+     "title": "ACTN3 genotype is associated with human elite athletic performance.",
+     "journal": "American journal of human genetics",
+     "year": 2003,
+     "pmid": "12879365",
+     "pmcid": "PMC1180686",
+     "doi": "10.1086/377590",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12879365/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s5",
+     "type": "study",
+     "authors": "El Ouali EM, Barthelemy B, Coso JD, Hackney AC, Laher I, Govindasamy K, Mesfioui A, Granacher U, Zouhal H.",
+     "title": "Response To Comment on: \"A Systematic Review and Meta-Analysis of the Association Between ACTN3 R577X Genotypes and Performance in Endurance Versus Power Athletes and Non-Athletes\".",
+     "journal": "Sports medicine - open",
+     "year": 2025,
+     "pmid": "40457121",
+     "pmcid": "PMC12130427",
+     "doi": "10.1186/s40798-025-00873-2",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40457121/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s6",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation record rs1815739",
+     "journal": null,
+     "year": null,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/variation/human/rs1815739?content-type=application/json",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/variants/actn3/protein_actn3_pdb_1tjt.png",
+     "commons_title": "File:Protein ACTN3 PDB 1tjt.png",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Protein_ACTN3_PDB_1tjt.png",
+     "author": "Emw",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "caption": "Ribbon model of the actin-binding domain of human alpha-actinin-3 (PDB entry 1TJT). This is only part of the protein and does not include position 577.",
+     "kind": "molecule"
+    }
+   ]
+  },
+  {
+   "id": "herc2",
+   "title": "Eye colour: a switch for pigment in the iris",
+   "category": "trait",
+   "gene": "HERC2",
+   "variants": [
+    {
+     "rsid": "rs12913832",
+     "chromosome": "15",
+     "position_grch37": 28365618,
+     "ref": "A",
+     "alt": "G",
+     "strand": "forward"
+    }
+   ],
+   "summary": [
+    {
+     "text": "rs12913832 sits in an intron of HERC2, inside a conserved stretch of DNA that regulates the neighbouring pigment gene OCA2.",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "text": "With the ancestral A allele, this region loops to the OCA2 promoter and raises OCA2 expression and melanin production, while the G allele weakens that contact.",
+     "sources": [
+      "s1",
+      "s3"
+     ]
+    },
+    {
+     "text": "It is the best-known single predictor of blue versus brown eyes, but eye colour is polygenic and intermediate colours are predicted poorly.",
+     "sources": [
+      "s3",
+      "s4",
+      "s5"
+     ]
+    },
+    {
+     "text": "Papers that describe the HERC2 coding strand write the same alleles as T (forward A) and C (forward G).",
+     "sources": [
+      "s1",
+      "s2",
+      "s6"
+     ]
+    }
+   ],
+   "genotypes": [
+    {
+     "alleles": "AA (forward strand)",
+     "effect": "Most often seen in people with brown eyes; some have blue eyes anyway.",
+     "sources": [
+      "s5",
+      "s3"
+     ],
+     "match": {
+      "rs12913832": "AA"
+     }
+    },
+    {
+     "alleles": "AG (forward strand)",
+     "effect": "Most often seen in people with brown eyes; some have blue eyes anyway.",
+     "sources": [
+      "s5",
+      "s3"
+     ],
+     "match": {
+      "rs12913832": "AG"
+     }
+    },
+    {
+     "alleles": "GG (forward strand)",
+     "effect": "Most often seen in people with blue eyes; a small share have brown eyes.",
+     "sources": [
+      "s5"
+     ],
+     "match": {
+      "rs12913832": "GG"
+     }
+    }
+   ],
+   "statistics": [
+    {
+     "label": "Europeans with GG who have brown eyes",
+     "value": "approximately 3%",
+     "population": "Europeans",
+     "source": "s5",
+     "evidence": "approximately 3% of Europeans with the rs12913832:GG genotype have brown eye colours"
+    },
+    {
+     "label": "AA or AG Norwegians in an earlier study who did not have the expected brown eyes",
+     "value": "43 of 166",
+     "population": "Norwegians",
+     "source": "s3",
+     "evidence": "43 of 166 Norwegians with the brown eye colour genotype rs12913832:AA or AG, did not have the expected brown eye colour"
+    },
+    {
+     "label": "How well this one SNP predicted eye colour (ordinal logistic regression)",
+     "value": "R2 = 0.68",
+     "population": "European-ancestry individuals (Sturm et al. 2008)",
+     "source": "s2",
+     "evidence": "rs12913832, predicted eye color significantly better (ordinal logistic regression R(2) = 0.68, association LOD = 444)"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "The genotype of a single SNP, rs12913832, is the primary predictor of blue and brown eye colours.",
+     "source": "s5"
+    },
+    {
+     "text": "Eye color is a polygenic phenotype, and many genetic variants have been highlighted, with the major contributor being the HERC2-OCA2 locus",
+     "source": "s4"
+    }
+   ],
+   "caveats": [
+    {
+     "text": "A genotype shifts the odds of an eye colour and does not determine it; other variants in OCA2, HERC2, TYR, TYRP1 and SLC24A4 are linked to exceptions.",
+     "sources": [
+      "s3",
+      "s5"
+     ]
+    },
+    {
+     "text": "Much of the evidence comes from people of European ancestry, so the figures may not carry over to other populations.",
+     "sources": [
+      "s2",
+      "s3",
+      "s5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "type": "study",
+     "authors": "Visser M, Kayser M, Palstra RJ.",
+     "title": "HERC2 rs12913832 modulates human pigmentation by attenuating chromatin-loop formation between a long-range enhancer and the OCA2 promoter.",
+     "journal": "Genome research",
+     "year": 2012,
+     "pmid": "22234890",
+     "pmcid": "PMC3290780",
+     "doi": "10.1101/gr.128652.111",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22234890/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s2",
+     "type": "study",
+     "authors": "Sturm RA, Duffy DL, Zhao ZZ, Leite FP, Stark MS, Hayward NK, Martin NG, Montgomery GW.",
+     "title": "A single SNP in an evolutionary conserved region within intron 86 of the HERC2 gene determines human blue-brown eye color.",
+     "journal": "American journal of human genetics",
+     "year": 2008,
+     "pmid": "18252222",
+     "pmcid": "PMC2427173",
+     "doi": "10.1016/j.ajhg.2007.11.005",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18252222/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s3",
+     "type": "study",
+     "authors": "Salvo NM, Andersen JD, Janssen K, Meyer OL, Berg T, Børsting C, Olsen GH.",
+     "title": "Association between Variants in the <i>OCA2-HERC2</i> Region and Blue Eye Colour in <i>HERC2</i> rs12913832 AA and AG Individuals.",
+     "journal": "Genes",
+     "year": 2023,
+     "pmid": "36980970",
+     "pmcid": "PMC10048254",
+     "doi": "10.3390/genes14030698",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36980970/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s4",
+     "type": "review",
+     "authors": "Brancato D, Coniglio E, Bruno F, Agostini V, Saccone S, Federico C.",
+     "title": "Forensic DNA Phenotyping: Genes and Genetic Variants for Eye Color Prediction.",
+     "journal": "Genes",
+     "year": 2023,
+     "pmid": "37628655",
+     "pmcid": "PMC10454093",
+     "doi": "10.3390/genes14081604",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37628655/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s5",
+     "type": "study",
+     "authors": "Meyer OS, Lunn MMB, Garcia SL, Kjærbye AB, Morling N, Børsting C, Andersen JD.",
+     "title": "Association between brown eye colour in rs12913832:GG individuals and SNPs in TYR, TYRP1, and SLC24A4.",
+     "journal": "PloS one",
+     "year": 2020,
+     "pmid": "32915910",
+     "pmcid": "PMC7485777",
+     "doi": "10.1371/journal.pone.0239131",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32915910/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s6",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation and VEP records for rs12913832",
+     "journal": "Ensembl GRCh37 REST",
+     "year": 2026,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/vep/human/id/rs12913832?content-type=application/json",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/variants/herc2/blue_iris.jpg",
+     "commons_title": "File:A blue eye.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_blue_eye.jpg",
+     "author": "8thstar at English Wikipedia.",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "caption": "A blue human iris (illustration of the trait; genotype unknown).",
+     "kind": "phenotype"
+    },
+    {
+     "file": "images/variants/herc2/brown_iris.jpg",
+     "commons_title": "File:A human male brown eye.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:A_human_male_brown_eye.jpg",
+     "author": "Bobbyphotographer",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "caption": "A brown human iris (illustration of the trait; genotype unknown).",
+     "kind": "phenotype"
+    }
+   ]
+  },
+  {
+   "id": "tas2r38",
+   "title": "Bitter taste: tasters and non-tasters",
+   "category": "trait",
+   "gene": "TAS2R38",
+   "variants": [
+    {
+     "rsid": "rs713598",
+     "chromosome": "7",
+     "position_grch37": 141673345,
+     "ref": "C",
+     "alt": "G",
+     "strand": "forward"
+    },
+    {
+     "rsid": "rs1726866",
+     "chromosome": "7",
+     "position_grch37": 141672705,
+     "ref": "G",
+     "alt": "A",
+     "strand": "forward"
+    },
+    {
+     "rsid": "rs10246939",
+     "chromosome": "7",
+     "position_grch37": 141672604,
+     "ref": "T",
+     "alt": "C",
+     "strand": "forward"
+    }
+   ],
+   "summary": [
+    {
+     "text": "TAS2R38 encodes a bitter taste receptor that responds to the compounds PTC and PROP.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "Three coding variants change amino acids 49, 262 and 296, and the two common combinations are called PAV (taster) and AVI (non-taster).",
+     "sources": [
+      "s3",
+      "s4",
+      "s6"
+     ]
+    },
+    {
+     "text": "On the GRCh37 forward strand, PAV corresponds to G at rs713598, G at rs1726866 and C at rs10246939, and AVI to C, A and T.",
+     "sources": [
+      "s6"
+     ]
+    },
+    {
+     "text": "rs713598 alone is a useful but imperfect proxy: the three variants are strongly but not completely linked and rarer combinations exist, so all three are needed to describe a haplotype.",
+     "sources": [
+      "s3",
+      "s1"
+     ]
+    }
+   ],
+   "genotypes": [
+    {
+     "alleles": "PAV/PAV: rs713598 GG, rs1726866 GG, rs10246939 CC (forward strand)",
+     "effect": "Taster, typically the most sensitive to PTC and PROP.",
+     "sources": [
+      "s4",
+      "s6"
+     ],
+     "match": {
+      "rs713598": "GG",
+      "rs1726866": "GG",
+      "rs10246939": "CC"
+     }
+    },
+    {
+     "alleles": "PAV/AVI: rs713598 CG, rs1726866 AG, rs10246939 CT (forward strand)",
+     "effect": "Usually a taster with intermediate sensitivity. Unphased data that are heterozygous at all three sites are usually read as PAV/AVI, but rarer pairs are possible.",
+     "sources": [
+      "s4",
+      "s3",
+      "s6"
+     ],
+     "match": {
+      "rs713598": "CG",
+      "rs1726866": "GA",
+      "rs10246939": "TC"
+     }
+    },
+    {
+     "alleles": "AVI/AVI: rs713598 CC, rs1726866 AA, rs10246939 TT (forward strand)",
+     "effect": "Usually a non-taster for PTC and PROP.",
+     "sources": [
+      "s4",
+      "s6"
+     ],
+     "match": {
+      "rs713598": "CC",
+      "rs1726866": "AA",
+      "rs10246939": "TT"
+     }
+    }
+   ],
+   "statistics": [
+    {
+     "label": "Share of variance in PTC sensitivity explained by TAS2R38 haplotypes",
+     "value": "55 to 85%",
+     "population": "Study population of Kim et al. 2003",
+     "source": "s1",
+     "evidence": "for 55 to 85% of the variance in PTC sensitivity"
+    },
+    {
+     "label": "Odds ratio, PAV taster genotype and taster phenotype (PTC/PROP)",
+     "value": "OR 5.88 (CI 3.87 to 8.95)",
+     "population": "Meta-analysis, pooled studies",
+     "source": "s5",
+     "evidence": "was significantly (OR, 5.88; CI [3.87, 8.95], p < .001) associated with taster phenotype for bitter compounds (PTC/PROP)"
+    },
+    {
+     "label": "Odds ratio, AVI non-taster genotype and non-taster phenotype",
+     "value": "OR 6.73 (CI 4.57 to 9.90)",
+     "population": "Meta-analysis, pooled studies",
+     "source": "s5",
+     "evidence": "was significantly (OR, 6.73; CI [4.57, 9.90], p < .001) associated with nontaster phenotype for bitter compounds"
+    },
+    {
+     "label": "Linkage disequilibrium among the three TAS2R38 SNPs",
+     "value": "R2 = 0.80 to 0.93",
+     "population": "1000 Genomes populations",
+     "source": "s3",
+     "evidence": "variants are in strong LD (R2 = 0.80−0.93, D′ = 0.997−0.998)"
+    },
+    {
+     "label": "Frequency of the AAI haplotype in Africa",
+     "value": "7 to 33%",
+     "population": "African populations",
+     "source": "s3",
+     "evidence": "the AAI haplotype is uniquely present in Africa, where it occurs at moderate-high frequencies (7–33%)"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "We identified three coding SNPs giving rise to five haplotypes in this gene worldwide.",
+     "source": "s1"
+    },
+    {
+     "text": "Functional expression studies demonstrate that five different haplotypes from the hTAS2R38 gene code for operatively distinct receptors.",
+     "source": "s2"
+    }
+   ],
+   "caveats": [
+    {
+     "text": "PTC and PROP tasting does not describe all bitterness; other bitter receptor genes also affect how bitter compounds taste.",
+     "sources": [
+      "s7",
+      "s8"
+     ]
+    },
+    {
+     "text": "Less common haplotypes, notably in African populations, are linked to intermediate sensitivity and are missed by a single-SNP reading.",
+     "sources": [
+      "s3",
+      "s9"
+     ]
+    },
+    {
+     "text": "Links with diet and health are less settled than the link with PTC and PROP tasting; for example, a meta-analysis found no significant association between bitter taste sensitivity and overall weight status.",
+     "sources": [
+      "s10"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "type": "study",
+     "authors": "Kim UK, Jorgenson E, Coon H, Leppert M, Risch N, Drayna D.",
+     "title": "Positional cloning of the human quantitative trait locus underlying taste sensitivity to phenylthiocarbamide.",
+     "journal": "Science (New York, N.Y.)",
+     "year": 2003,
+     "pmid": "12595690",
+     "pmcid": null,
+     "doi": "10.1126/science.1080190",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12595690/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s2",
+     "type": "study",
+     "authors": "Bufe B, Breslin PA, Kuhn C, Reed DR, Tharp CD, Slack JP, Kim UK, Drayna D, Meyerhof W.",
+     "title": "The molecular basis of individual differences in phenylthiocarbamide and propylthiouracil bitterness perception.",
+     "journal": "Current biology : CB",
+     "year": 2005,
+     "pmid": "15723792",
+     "pmcid": "PMC1400547",
+     "doi": "10.1016/j.cub.2005.01.047",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/15723792/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s3",
+     "type": "study",
+     "authors": "Risso DS, Mezzavilla M, Pagani L, Robino A, Morini G, Tofanelli S, Carrai M, Campa D, Barale R, Caradonna F, Gasparini P, Luiselli D, Wooding S, Drayna D.",
+     "title": "Global diversity in the TAS2R38 bitter taste receptor: revisiting a classic evolutionary PROPosal.",
+     "journal": "Scientific reports",
+     "year": 2016,
+     "pmid": "27138342",
+     "pmcid": "PMC4853779",
+     "doi": "10.1038/srep25506",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27138342/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s4",
+     "type": "review",
+     "authors": "Mao Z, Cheng W, Li Z, Yao M, Sun K.",
+     "title": "Clinical Associations of Bitter Taste Perception and Bitter Taste Receptor Variants and the Potential for Personalized Healthcare.",
+     "journal": "Pharmacogenomics and personalized medicine",
+     "year": 2023,
+     "pmid": "36819962",
+     "pmcid": "PMC9936560",
+     "doi": "10.2147/pgpm.s390201",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36819962/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s5",
+     "type": "meta-analysis",
+     "authors": "Shivam V.",
+     "title": "A meta-analysis on polymorphic trait of taste perception mediated by TAS2R38 genotype.",
+     "journal": "Experimental and clinical psychopharmacology",
+     "year": 2024,
+     "pmid": "38815112",
+     "pmcid": null,
+     "doi": "10.1037/pha0000728",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38815112/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s6",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation and VEP records for rs713598, rs1726866 and rs10246939",
+     "journal": "Ensembl GRCh37 REST",
+     "year": 2026,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/vep/human/id/rs713598, rs1726866 and rs10246939?content-type=application/json",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s7",
+     "type": "study",
+     "authors": "Ledda M, Kutalik Z, Souza Destito MC, Souza MM, Cirillo CA, Zamboni A, Martin N, Morya E, Sameshima K, Beckmann JS, le Coutre J, Bergmann S, Genick UK.",
+     "title": "GWAS of human bitter taste perception identifies new loci and reveals additional complexity of bitter taste genetics.",
+     "journal": "Human molecular genetics",
+     "year": 2014,
+     "pmid": "23966204",
+     "pmcid": "PMC3857948",
+     "doi": "10.1093/hmg/ddt404",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23966204/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s8",
+     "type": "review",
+     "authors": "Miller-Kasprzak E, Bogdański P.",
+     "title": "Genetic Variants Influencing Taste Perception and Food Preferences: Current Evidence.",
+     "journal": "Nutrients",
+     "year": 2026,
+     "pmid": "42588153",
+     "pmcid": "PMC13468555",
+     "doi": "10.3390/nu18152531",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42588153/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s9",
+     "type": "study",
+     "authors": "Campbell MC, Ranciaro A, Froment A, Hirbo J, Omar S, Bodo JM, Nyambo T, Lema G, Zinshteyn D, Drayna D, Breslin PA, Tishkoff SA.",
+     "title": "Evolution of functionally diverse alleles associated with PTC bitter taste sensitivity in Africa.",
+     "journal": "Molecular biology and evolution",
+     "year": 2012,
+     "pmid": "22130969",
+     "pmcid": "PMC3341826",
+     "doi": "10.1093/molbev/msr293",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22130969/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s10",
+     "type": "meta-analysis",
+     "authors": "Shareef A, Mulaw GF, Rathore K, Irwin C, Vincze L, Rigby R, Jani R.",
+     "title": "Association between Bitter Taste Sensitivity and Weight Status in Adults: A Systematic Review and Meta-Analysis.",
+     "journal": "Nutrition reviews",
+     "year": 2026,
+     "pmid": "40875594",
+     "pmcid": "PMC12696387",
+     "doi": "10.1093/nutrit/nuaf160",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40875594/",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/variants/tas2r38/phenylthiourea.svg",
+     "commons_title": "File:1-phenylthiourea 200.svg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:1-phenylthiourea_200.svg",
+     "author": "Emeldir (talk)",
+     "license": "Public domain",
+     "license_url": null,
+     "caption": "Structure of phenylthiourea (PTC), a classic bitter test compound for TAS2R38.",
+     "kind": "molecule"
+    },
+    {
+     "file": "images/variants/tas2r38/propylthiouracil.svg",
+     "commons_title": "File:Propylthiouracil Structural Formula V.1.svg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Propylthiouracil_Structural_Formula_V.1.svg",
+     "author": "Jü",
+     "license": "Public domain",
+     "license_url": null,
+     "caption": "Structure of 6-n-propylthiouracil (PROP), another standard test compound.",
+     "kind": "molecule"
+    }
+   ]
+  },
+  {
+   "id": "abcc11",
+   "title": "Earwax type: wet or dry (ABCC11)",
+   "category": "trait",
+   "gene": "ABCC11",
+   "variants": [
+    {
+     "rsid": "rs17822931",
+     "chromosome": "16",
+     "position_grch37": 48258198,
+     "ref": "C",
+     "alt": "T",
+     "strand": "forward"
+    }
+   ],
+   "summary": [
+    {
+     "text": "A single variant in the ABCC11 gene, known as 538G>A, determines whether earwax is wet or dry.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "The dry-type version produces a protein that is misfolded and broken down inside the cell.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "The same variant strongly reduces the typical compounds behind underarm odour.",
+     "sources": [
+      "s3"
+     ]
+    },
+    {
+     "text": "The dry-type allele is most common in Chinese and Korean populations.",
+     "sources": [
+      "s1"
+     ]
+    }
+   ],
+   "genotypes": [
+    {
+     "alleles": "CC (forward strand; GG in the gene-based notation)",
+     "effect": "Wet earwax.",
+     "sources": [
+      "s1",
+      "s6"
+     ],
+     "match": {
+      "rs17822931": "CC"
+     }
+    },
+    {
+     "alleles": "CT (forward strand; GA)",
+     "effect": "Wet earwax, because the wet type is dominant.",
+     "sources": [
+      "s1",
+      "s5",
+      "s6"
+     ],
+     "match": {
+      "rs17822931": "CT"
+     }
+    },
+    {
+     "alleles": "TT (forward strand; AA)",
+     "effect": "Dry earwax and a marked reduction in typical underarm odour compounds.",
+     "sources": [
+      "s1",
+      "s3",
+      "s6"
+     ],
+     "match": {
+      "rs17822931": "TT"
+     }
+    }
+   ],
+   "statistics": [
+    {
+     "label": "Frequency of wet earwax",
+     "value": "about 95% and about 100%",
+     "population": "European and African origin populations respectively",
+     "source": "s5",
+     "evidence": "very common in populations of European and African origin (~95% and ~100%, respectively)"
+    },
+    {
+     "label": "Wet-type genotype among people seeking care for strong underarm odour",
+     "value": "98.7% (78/79), versus 35.4% (57/161) in the general population sample",
+     "population": "Japanese, Nagasaki and Okinawa",
+     "source": "s5",
+     "evidence": "A total of 78 (98.7%) of 79 AO patients had either the GG or GA genotype, while these genotypes were observed in 35.4% (57/161)"
+    },
+    {
+     "label": "White European non-odorous genotype carriers still using deodorant",
+     "value": "77.8%",
+     "population": "UK ALSPAC cohort",
+     "source": "s4",
+     "evidence": "77.8% of white European genotypically nonodorous individuals still used deodorant"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "The 538G --> A SNP is the first example of DNA polymorphism determining a visible genetic trait.",
+     "source": "s1"
+    }
+   ],
+   "caveats": [
+    {
+     "text": "A rare 27-base deletion elsewhere in ABCC11 was also found in a few people of Asian ancestry, so this one position does not capture every variant in the gene.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Underarm odour also depends on skin bacteria acting on sweat, so genotype does not fully predict how someone smells.",
+     "sources": [
+      "s3",
+      "s5"
+     ]
+    },
+    {
+     "text": "Many papers use G and A (gene strand); on the GRCh37 forward strand the same alleles read C and T.",
+     "sources": [
+      "s6",
+      "s1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "type": "study",
+     "authors": "Yoshiura K, Kinoshita A, Ishida T, Ninokata A, Ishikawa T, Kaname T, Bannai M, Tokunaga K, Sonoda S, Komaki R, Ihara M, Saenko VA, Alipov GK, Sekine I, Komatsu K, Takahashi H, Nakashima M, Sosonkina N, Mapendano CK, Ghadami M, Nomura M, Liang DS, Miwa N, Kim DK, Garidkhuu A, Natsume N, Ohta T, Tomita H, Kaneko A, Kikuchi M, Russomando G, Hirayama K, Ishibashi M, Takahashi A, Saitou N, Murray JC, Saito S, Nakamura Y, Niikawa N.",
+     "title": "A SNP in the ABCC11 gene is the determinant of human earwax type.",
+     "journal": "Nature genetics",
+     "year": 2006,
+     "pmid": "16444273",
+     "pmcid": null,
+     "doi": "10.1038/ng1733",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16444273/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s2",
+     "type": "study",
+     "authors": "Toyoda Y, Sakurai A, Mitani Y, Nakashima M, Yoshiura K, Nakagawa H, Sakai Y, Ota I, Lezhava A, Hayashizaki Y, Niikawa N, Ishikawa T.",
+     "title": "Earwax, osmidrosis, and breast cancer: why does one SNP (538G>A) in the human ABC transporter ABCC11 gene determine earwax type?",
+     "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+     "year": 2009,
+     "pmid": "19383836",
+     "pmcid": null,
+     "doi": "10.1096/fj.09-129098",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19383836/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s3",
+     "type": "study",
+     "authors": "Martin A, Saathoff M, Kuhn F, Max H, Terstegen L, Natsch A.",
+     "title": "A functional ABCC11 allele is essential in the biochemical formation of human axillary odor.",
+     "journal": "The Journal of investigative dermatology",
+     "year": 2010,
+     "pmid": "19710689",
+     "pmcid": null,
+     "doi": "10.1038/jid.2009.254",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19710689/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s4",
+     "type": "study",
+     "authors": "Rodriguez S, Steer CD, Farrow A, Golding J, Day IN.",
+     "title": "Dependence of deodorant usage on ABCC11 genotype: scope for personalized genetics in personal hygiene.",
+     "journal": "The Journal of investigative dermatology",
+     "year": 2013,
+     "pmid": "23325016",
+     "pmcid": "PMC3674910",
+     "doi": "10.1038/jid.2012.480",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23325016/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s5",
+     "type": "study",
+     "authors": "Nakano M, Miwa N, Hirano A, Yoshiura K, Niikawa N.",
+     "title": "A strong association of axillary osmidrosis with the wet earwax type determined by genotyping of the ABCC11 gene.",
+     "journal": "BMC genetics",
+     "year": 2009,
+     "pmid": "19650936",
+     "pmcid": "PMC2731057",
+     "doi": "10.1186/1471-2156-10-42",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19650936/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s6",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation record rs17822931",
+     "journal": null,
+     "year": null,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/variation/human/rs17822931?content-type=application/json",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/variants/abcc11/dry_earwax_cropped.jpg",
+     "commons_title": "File:Dry earwax cropped.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dry_earwax_cropped.jpg",
+     "author": "User:Kelvinc",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "caption": "Dry-type earwax: pale, flaky material.",
+     "kind": "phenotype"
+    },
+    {
+     "file": "images/variants/abcc11/abcc11_cellular_processes_01.svg",
+     "commons_title": "File:ABCC11 cellular processes 01.svg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:ABCC11_cellular_processes_01.svg",
+     "author": "Kuebi = Armin Kübelbeck",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "caption": "Diagram (labels in German) of an apocrine secretory cell: the normal ABCC11 protein matures and reaches vesicles, while the R180 variant is tagged and degraded.",
+     "kind": "diagram"
+    }
+   ]
+  },
+  {
+   "id": "mc1r",
+   "title": "Red hair: the MC1R receptor",
+   "category": "trait",
+   "gene": "MC1R",
+   "variants": [
+    {
+     "rsid": "rs1805007",
+     "chromosome": "16",
+     "position_grch37": 89986117,
+     "ref": "C",
+     "alt": "T",
+     "strand": "forward"
+    },
+    {
+     "rsid": "rs1805008",
+     "chromosome": "16",
+     "position_grch37": 89986144,
+     "ref": "C",
+     "alt": "T",
+     "strand": "forward"
+    },
+    {
+     "rsid": "rs1805009",
+     "chromosome": "16",
+     "position_grch37": 89986546,
+     "ref": "G",
+     "alt": "C",
+     "strand": "forward"
+    }
+   ],
+   "summary": [
+    {
+     "text": "MC1R is a receptor on pigment cells whose activation leads them to make dark eumelanin; when its signalling is lost, they make red-yellow pheomelanin instead.",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "text": "rs1805007 changes arginine 151 to cysteine (R151C) and is strongly associated with red hair.",
+     "sources": [
+      "s3",
+      "s6"
+     ]
+    },
+    {
+     "text": "Other MC1R alleles linked to red hair include rs1805008 (R160W) and rs1805009 (D294H).",
+     "sources": [
+      "s3",
+      "s4",
+      "s6"
+     ]
+    },
+    {
+     "text": "Red hair is usually inherited recessively, typically needing two MC1R variants, yet most people with two variants do not have red hair.",
+     "sources": [
+      "s4",
+      "s1"
+     ]
+    }
+   ],
+   "genotypes": [
+    {
+     "alleles": "rs1805007 CC (forward strand)",
+     "effect": "No R151C allele; other MC1R variants or other genes can still contribute to red hair.",
+     "sources": [
+      "s1",
+      "s4",
+      "s6"
+     ],
+     "match": {
+      "rs1805007": "CC"
+     }
+    },
+    {
+     "alleles": "rs1805007 CT (forward strand)",
+     "effect": "One R151C allele; red hair is more likely than with none, especially with a second MC1R variant on the other copy.",
+     "sources": [
+      "s4",
+      "s1",
+      "s6"
+     ],
+     "match": {
+      "rs1805007": "CT"
+     }
+    },
+    {
+     "alleles": "rs1805007 TT (forward strand)",
+     "effect": "Two R151C alleles; strongly favours red hair but does not guarantee it.",
+     "sources": [
+      "s4",
+      "s3",
+      "s1",
+      "s6"
+     ],
+     "match": {
+      "rs1805007": "TT"
+     }
+    }
+   ],
+   "statistics": [
+    {
+     "label": "Odds ratio for red hair with R151C (rs1805007)",
+     "value": "OR 8.10 (95% CI 5.82 to 11.28)",
+     "population": "Meta-analysis, pooled studies",
+     "source": "s3",
+     "evidence": "ranged from 2.99 (1.51-5.91) for p.D84E to 8.10 (5.82-11.28) for p.R151C"
+    },
+    {
+     "label": "Red-haired people carrying two MC1R variants",
+     "value": "93%",
+     "population": "UK Biobank, white British ancestry",
+     "source": "s1",
+     "evidence": "Although 93% of individuals with red hair carry two MC1R variants, these make up only 15% of people who carry two MC1R variants."
+    },
+    {
+     "label": "People with two MC1R variants who are in the red-haired group",
+     "value": "15%",
+     "population": "UK Biobank, white British ancestry",
+     "source": "s1",
+     "evidence": "these make up only 15% of people who carry two MC1R variants"
+    },
+    {
+     "label": "People with two MC1R variants who have light brown hair",
+     "value": "41%",
+     "population": "UK Biobank, white British ancestry",
+     "source": "s1",
+     "evidence": "The majority of people with two variants have blonde (15%) or light brown hair (41%)."
+    },
+    {
+     "label": "Share of SNP heritability of red hair explained by MC1R",
+     "value": "73%",
+     "population": "UK Biobank, white British ancestry",
+     "source": "s1",
+     "evidence": "MC1R only explains 73% of the SNP heritability for red hair in UK Biobank"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "MC1R variants are the principal genetic cause of red hair colour, but with variable penetrance.",
+     "source": "s1"
+    },
+    {
+     "text": "The data provide evidence for a dosage effect of MC1R variants on hair as well as skin colour.",
+     "source": "s4"
+    }
+   ],
+   "caveats": [
+    {
+     "text": "A single variant cannot predict hair colour: other MC1R alleles, including rare ones, and other genes such as ASIP also matter.",
+     "sources": [
+      "s1",
+      "s5"
+     ]
+    },
+    {
+     "text": "Some MC1R variants, including R151C, are also associated with higher melanoma risk; this is a raised risk, not certainty.",
+     "sources": [
+      "s3",
+      "s2"
+     ]
+    },
+    {
+     "text": "The odds ratios and percentages come largely from European-ancestry groups and may differ elsewhere.",
+     "sources": [
+      "s1",
+      "s4",
+      "s5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "type": "study",
+     "authors": "Morgan MD, Pairo-Castineira E, Rawlik K, Canela-Xandri O, Rees J, Sims D, Tenesa A, Jackson IJ.",
+     "title": "Genome-wide study of hair colour in UK Biobank explains most of the SNP heritability.",
+     "journal": "Nature communications",
+     "year": 2018,
+     "pmid": "30531825",
+     "pmcid": "PMC6288091",
+     "doi": "10.1038/s41467-018-07691-z",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30531825/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s2",
+     "type": "review",
+     "authors": "Ebrahimi KR, Ostrowski SM, Fisher DE.",
+     "title": "Unique Features of Melanoma Risk and Diagnosis in Red-Haired Populations.",
+     "journal": "International journal of molecular sciences",
+     "year": 2026,
+     "pmid": "42737661",
+     "pmcid": "PMC13566574",
+     "doi": "10.3390/ijms27177765",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42737661/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s3",
+     "type": "meta-analysis",
+     "authors": "Raimondi S, Sera F, Gandini S, Iodice S, Caini S, Maisonneuve P, Fargnoli MC.",
+     "title": "MC1R variants, melanoma and red hair color phenotype: a meta-analysis.",
+     "journal": "International journal of cancer",
+     "year": 2008,
+     "pmid": "18366057",
+     "pmcid": null,
+     "doi": "10.1002/ijc.23396",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18366057/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s4",
+     "type": "study",
+     "authors": "Flanagan N, Healy E, Ray A, Philips S, Todd C, Jackson IJ, Birch-Machin MA, Rees JL.",
+     "title": "Pleiotropic effects of the melanocortin 1 receptor (MC1R) gene on human pigmentation.",
+     "journal": "Human molecular genetics",
+     "year": 2000,
+     "pmid": "11030758",
+     "pmcid": null,
+     "doi": "10.1093/hmg/9.17.2531",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11030758/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s5",
+     "type": "study",
+     "authors": "Kashyap DK, Agrawal SJ, Karthikeyan M, Biradar D, Ramesh E, Subramanian K, Kumar L, Chorol U, Bandopadhyay A, Vasanthakumar A, Pasupuleti N, Jayavelu T, Mahato AK, Govindaraj P, Chaubey G, Kahali B, Natarajan VT, Thangaraj K.",
+     "title": "Novel MC1R variants cause red hair and lighter skin color.",
+     "journal": "HGG advances",
+     "year": 2026,
+     "pmid": "41935955",
+     "pmcid": "PMC13125196",
+     "doi": "10.1016/j.xhgg.2026.100603",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41935955/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s6",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation and VEP records for rs1805007, rs1805008 and rs1805009",
+     "journal": "Ensembl GRCh37 REST",
+     "year": 2026,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/vep/human/id/rs1805007, rs1805008 and rs1805009?content-type=application/json",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "apoe",
+   "title": "APOE e2, e3, e4 and Alzheimer disease",
+   "category": "health",
+   "gene": "APOE",
+   "variants": [
+    {
+     "rsid": "rs429358",
+     "chromosome": "19",
+     "position_grch37": 45411941,
+     "ref": "T",
+     "alt": "C",
+     "strand": "forward"
+    },
+    {
+     "rsid": "rs7412",
+     "chromosome": "19",
+     "position_grch37": 45412079,
+     "ref": "C",
+     "alt": "T",
+     "strand": "forward"
+    }
+   ],
+   "summary": [
+    {
+     "text": "Two positions in the APOE gene, which change the protein at amino acids 112 and 158, together define the three common versions e2, e3 and e4.",
+     "sources": [
+      "s7",
+      "s10",
+      "s11"
+     ]
+    },
+    {
+     "text": "The e4 version raises the risk of late-onset Alzheimer disease and e2 lowers it, compared with the common e3/e3 genotype.",
+     "sources": [
+      "s1",
+      "s7"
+     ]
+    },
+    {
+     "text": "The size of the effect differs between population groups, and not every carrier of e4 develops the disease.",
+     "sources": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    {
+     "text": "Absolute risk estimates vary widely with the study, the age range and the outcome counted, so no single percentage applies to a person.",
+     "sources": [
+      "s2",
+      "s3",
+      "s4"
+     ]
+    },
+    {
+     "text": "An earlier large meta-analysis also found e4 to be a major risk factor in all ethnic groups studied, with a weaker association among African Americans and Hispanics.",
+     "sources": [
+      "s5"
+     ]
+    }
+   ],
+   "genotypes": [
+    {
+     "alleles": "rs429358 TT + rs7412 CC (e3/e3)",
+     "effect": "The most common reference genotype against which the others are compared.",
+     "sources": [
+      "s1",
+      "s7"
+     ],
+     "match": {
+      "rs429358": "TT",
+      "rs7412": "CC"
+     }
+    },
+    {
+     "alleles": "rs429358 TT + rs7412 CT (e2/e3)",
+     "effect": "Lower odds of Alzheimer disease than e3/e3 in White and Black participants; no clear difference in Hispanic participants.",
+     "sources": [
+      "s1",
+      "s7"
+     ],
+     "match": {
+      "rs429358": "TT",
+      "rs7412": "CT"
+     }
+    },
+    {
+     "alleles": "rs429358 TT + rs7412 TT (e2/e2)",
+     "effect": "Rare; lower odds than e3/e3 in White participants, with uncertain estimates in Black and Hispanic participants.",
+     "sources": [
+      "s1",
+      "s7"
+     ],
+     "match": {
+      "rs429358": "TT",
+      "rs7412": "TT"
+     }
+    },
+    {
+     "alleles": "rs429358 CT + rs7412 CC (e3/e4)",
+     "effect": "One e4 copy: higher risk than e3/e3, with the size of the increase differing by population.",
+     "sources": [
+      "s1",
+      "s2"
+     ],
+     "match": {
+      "rs429358": "TC",
+      "rs7412": "CC"
+     }
+    },
+    {
+     "alleles": "rs429358 CC + rs7412 CC (e4/e4)",
+     "effect": "Two e4 copies: the highest risk of these genotypes, though still not a certainty of dementia.",
+     "sources": [
+      "s1",
+      "s2",
+      "s3"
+     ],
+     "match": {
+      "rs429358": "CC",
+      "rs7412": "CC"
+     }
+    },
+    {
+     "alleles": "rs429358 CT + rs7412 CT (e2/e4, or rarely e1/e3)",
+     "effect": "Unphased data cannot tell e2/e4 from the very rare e1/e3; studies usually treat it as e2/e4, which had higher odds than e3/e3 in White and Black participants.",
+     "sources": [
+      "s8",
+      "s9",
+      "s1"
+     ],
+     "match": {
+      "rs429358": "TC",
+      "rs7412": "CT"
+     }
+    }
+   ],
+   "statistics": [
+    {
+     "label": "Odds ratio for Alzheimer disease, e3/e4 vs e3/e3",
+     "value": "4.54 (95% CI 3.99-5.17)",
+     "population": "East Asian",
+     "source": "s1",
+     "evidence": "East Asian (OR, 4.54; 95% CI, 3.99-5.17)"
+    },
+    {
+     "label": "Odds ratio, e3/e4 vs e3/e3",
+     "value": "3.46 (3.27-3.65)",
+     "population": "Non-Hispanic White",
+     "source": "s1",
+     "evidence": "White (OR, 3.46; 95% CI, 3.27-3.65)"
+    },
+    {
+     "label": "Odds ratio, e3/e4 vs e3/e3",
+     "value": "2.18 (1.90-2.49)",
+     "population": "Non-Hispanic Black",
+     "source": "s1",
+     "evidence": "Black (OR, 2.18; 95% CI, 1.90-2.49)"
+    },
+    {
+     "label": "Odds ratio, e3/e4 vs e3/e3",
+     "value": "1.90 (1.65-2.18)",
+     "population": "Hispanic",
+     "source": "s1",
+     "evidence": "Hispanic (OR, 1.90; 95% CI, 1.65-2.18)"
+    },
+    {
+     "label": "Odds ratio, e4/e4 vs e3/e3",
+     "value": "13.04 (11.31-15.04)",
+     "population": "Non-Hispanic White",
+     "source": "s1",
+     "evidence": "13.04 (11.31-15.04)"
+    },
+    {
+     "label": "Odds ratio, e4/e4 vs e3/e3",
+     "value": "6.49 (5.07-8.31)",
+     "population": "Non-Hispanic Black",
+     "source": "s1",
+     "evidence": "6.49 (5.07-8.31)"
+    },
+    {
+     "label": "Odds ratio, e4/e4 vs e3/e3",
+     "value": "3.62 (2.56-5.11)",
+     "population": "Hispanic",
+     "source": "s1",
+     "evidence": "3.62 (2.56-5.11)"
+    },
+    {
+     "label": "Odds ratio, e2/e4 vs e3/e3",
+     "value": "2.23 (1.90-2.62)",
+     "population": "Non-Hispanic White",
+     "source": "s1",
+     "evidence": "2.23 (1.90-2.62)"
+    },
+    {
+     "label": "Odds ratio, e2/e4 vs e3/e3",
+     "value": "1.63 (1.24-2.13)",
+     "population": "Non-Hispanic Black",
+     "source": "s1",
+     "evidence": "1.63 (1.24-2.13)"
+    },
+    {
+     "label": "Odds ratio, e2/e4 vs e3/e3",
+     "value": "1.11 (0.72-1.72), not significant",
+     "population": "Hispanic",
+     "source": "s1",
+     "evidence": "1.11 (0.72-1.72)"
+    },
+    {
+     "label": "Odds ratio, e2/e3 vs e3/e3",
+     "value": "0.53 (0.48-0.59)",
+     "population": "Non-Hispanic White",
+     "source": "s1",
+     "evidence": "0.53 (0.48-0.59)"
+    },
+    {
+     "label": "Odds ratio, e2/e2 vs e3/e3",
+     "value": "0.39 (0.25-0.61)",
+     "population": "Non-Hispanic White",
+     "source": "s1",
+     "evidence": "0.39 (0.25-0.61)"
+    },
+    {
+     "label": "Lifetime risk of Alzheimer disease by age 85, no genotype information",
+     "value": "11% men, 14% women",
+     "population": "European ancestry (Rochester, USA incidence data)",
+     "source": "s2",
+     "evidence": "At the age of 85 the LTR of AD without reference to APOE genotype was 11% in males and 14% in females."
+    },
+    {
+     "label": "Lifetime risk of Alzheimer disease by age 85, e4/e4",
+     "value": "51% men to 60% women",
+     "population": "European ancestry (Rochester incidence data)",
+     "source": "s2",
+     "evidence": "this risk ranged from 51% for APOE44 male carriers to 60% for APOE44 female carriers"
+    },
+    {
+     "label": "Lifetime risk of Alzheimer disease by age 85, e3/e4",
+     "value": "23% men to 30% women",
+     "population": "European ancestry (Rochester incidence data)",
+     "source": "s2",
+     "evidence": "from 23% for APOE34 male carriers to 30% for APOE34 female carriers"
+    },
+    {
+     "label": "10-year risk of Alzheimer disease, e4/e4 (women, men)",
+     "value": "7%, 6% at 60-69; 16%, 12% at 70-79; 24%, 19% at 80 and older",
+     "population": "Danish general population",
+     "source": "s3",
+     "evidence": "7% and 6% at age 60-69 years, 16% and 12% at age 70-79 years, and 24% and 19% at age 80 years and older"
+    },
+    {
+     "label": "Cumulative incidence of mild cognitive impairment or dementia to age 80-85, e4/e4, starting unimpaired at 65-69",
+     "value": "30.76%-40.26%",
+     "population": "Framingham and Rotterdam cohorts",
+     "source": "s4",
+     "evidence": "30.76%-40.26% at 65-69 y"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "odds ratios alone are insufficient to assess these risks.",
+     "source": "s2"
+    },
+    {
+     "text": "Estimates of the absolute risk of MCI or dementia, particularly over short time intervals, are sensitive to sampling and a variety of methodological factors.",
+     "source": "s4"
+    }
+   ],
+   "caveats": [
+    {
+     "text": "Higher risk is not certainty: many e4 carriers never develop dementia, and people without e4 can develop it.",
+     "sources": [
+      "s2",
+      "s3"
+     ]
+    },
+    {
+     "text": "The absolute risk figures here come mainly from people of European ancestry and should not be transferred to other groups.",
+     "sources": [
+      "s2",
+      "s3",
+      "s4"
+     ]
+    },
+    {
+     "text": "Odds ratios are relative comparisons from research cohorts, including referred and volunteer participants, and are not a person's chance of disease.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "A 2024 study reported that nearly all e4/e4 homozygotes showed Alzheimer-type brain changes or biomarkers by older age; that is not the same as having symptoms, and the paper has a published erratum.",
+     "sources": [
+      "s6"
+     ]
+    },
+    {
+     "text": "A double heterozygous result is usually read as e2/e4 because e1 is very rare, but two-position data without phase cannot prove it.",
+     "sources": [
+      "s8",
+      "s9"
+     ]
+    },
+    {
+     "text": "Genotype combinations not listed would involve the rare e1 version or a calling error and should not be interpreted from this card.",
+     "sources": [
+      "s9"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "type": "study",
+     "authors": "Belloy ME, Andrews SJ, Le Guen Y, et al.",
+     "title": "APOE Genotype and Alzheimer Disease Risk Across Age, Sex, and Population Ancestry.",
+     "journal": "JAMA neurology",
+     "year": 2023,
+     "pmid": "37930705",
+     "pmcid": "PMC10628838",
+     "doi": "10.1001/jamaneurol.2023.3599",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37930705/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s2",
+     "type": "study",
+     "authors": "Genin E, Hannequin D, Wallon D, et al.",
+     "title": "APOE and Alzheimer disease: a major gene with semi-dominant inheritance.",
+     "journal": "Molecular psychiatry",
+     "year": 2011,
+     "pmid": "21556001",
+     "pmcid": "PMC3162068",
+     "doi": "10.1038/mp.2011.52",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21556001/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s3",
+     "type": "study",
+     "authors": "Rasmussen KL, Tybjærg-Hansen A, Nordestgaard BG, et al.",
+     "title": "Absolute 10-year risk of dementia by age, sex and APOE genotype: a population-based cohort study.",
+     "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+     "year": 2018,
+     "pmid": "30181149",
+     "pmcid": "PMC6148649",
+     "doi": "10.1503/cmaj.180066",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30181149/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s4",
+     "type": "study",
+     "authors": "Qian J, Wolters FJ, Beiser A, et al.",
+     "title": "APOE-related risk of mild cognitive impairment and dementia for prevention trials: An analysis of four cohorts.",
+     "journal": "PLoS medicine",
+     "year": 2017,
+     "pmid": "28323826",
+     "pmcid": "PMC5360223",
+     "doi": "10.1371/journal.pmed.1002254",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28323826/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s5",
+     "type": "meta-analysis",
+     "authors": "Farrer LA, Cupples LA, Haines JL, et al.",
+     "title": "Effects of age, sex, and ethnicity on the association between apolipoprotein E genotype and Alzheimer disease. A meta-analysis. APOE and Alzheimer Disease Meta Analysis Consortium.",
+     "journal": "JAMA",
+     "year": 1997,
+     "pmid": "9343467",
+     "pmcid": null,
+     "doi": "10.1001/jama.1997.03550160069041",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9343467/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s6",
+     "type": "study",
+     "authors": "Fortea J, Pegueroles J, Alcolea D, et al.",
+     "title": "APOE4 homozygozity represents a distinct genetic form of Alzheimer's disease.",
+     "journal": "Nature medicine",
+     "year": 2024,
+     "pmid": "38710950",
+     "pmcid": "PMC13310155",
+     "doi": "10.1038/s41591-024-02931-w",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38710950/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s7",
+     "type": "review",
+     "authors": "Husain MA, Laurent B, Plourde M",
+     "title": "APOE and Alzheimer's Disease: From Lipid Transport to Physiopathology and Therapeutics.",
+     "journal": "Frontiers in neuroscience",
+     "year": 2021,
+     "pmid": "33679311",
+     "pmcid": "PMC7925634",
+     "doi": "10.3389/fnins.2021.630502",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33679311/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s8",
+     "type": "study",
+     "authors": "Hussain SM, Robb C, Tonkin AM, et al.",
+     "title": "Association of plasma high-density lipoprotein cholesterol level with risk of incident dementia: a cohort study of healthy older adults.",
+     "journal": "The Lancet regional health. Western Pacific",
+     "year": 2024,
+     "pmid": "38456089",
+     "pmcid": "PMC10920036",
+     "doi": "10.1016/j.lanwpc.2023.100963",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38456089/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s9",
+     "type": "study",
+     "authors": "Mohammed W, Al Ameri M, Al Marzooqi S, et al.",
+     "title": "Landscape of Apolipoprotein (APOE) in the Emirati Population and Recommendations for a Genotyping Approach for Amyloid-Beta Monoclonal Antibodies (Aβ-mAbs) in Alzheimer's Disease Patients.",
+     "journal": "Cureus",
+     "year": 2026,
+     "pmid": "42499414",
+     "pmcid": "PMC13399946",
+     "doi": "10.7759/cureus.113196",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42499414/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s10",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation record rs429358",
+     "journal": "Ensembl REST (GRCh37)",
+     "year": 2026,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/variation/human/rs429358?content-type=application/json",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s11",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation record rs7412",
+     "journal": "Ensembl REST (GRCh37)",
+     "year": 2026,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/variation/human/rs7412?content-type=application/json",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/variants/apoe/apoe_22k_fragment_2001.png",
+     "commons_title": "File:ApoE 22k fragment 2001.png",
+     "page_url": "https://commons.wikimedia.org/wiki/File:ApoE_22k_fragment_2001.png",
+     "author": "Ajpolino",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "caption": "Structural model of the 22 kDa N-terminal fragment of apolipoprotein E4 (based on PDB entry 1B68).",
+     "kind": "molecule"
+    }
+   ]
+  },
+  {
+   "id": "hfe",
+   "title": "HFE C282Y and H63D and iron overload",
+   "category": "health",
+   "gene": "HFE",
+   "variants": [
+    {
+     "rsid": "rs1800562",
+     "chromosome": "6",
+     "position_grch37": 26093141,
+     "ref": "G",
+     "alt": "A",
+     "strand": "forward"
+    },
+    {
+     "rsid": "rs1799945",
+     "chromosome": "6",
+     "position_grch37": 26091179,
+     "ref": "C",
+     "alt": "G",
+     "strand": "forward"
+    }
+   ],
+   "summary": [
+    {
+     "text": "Two common changes in the HFE gene, C282Y (rs1800562 A) and H63D (rs1799945 G), are linked to the body taking up and keeping more iron.",
+     "sources": [
+      "s7",
+      "s11",
+      "s12"
+     ]
+    },
+    {
+     "text": "Most diagnosed HFE haemochromatosis involves two copies of C282Y, but many people with that genotype never develop iron-related disease.",
+     "sources": [
+      "s7",
+      "s3"
+     ]
+    },
+    {
+     "text": "Men with two C282Y copies are affected more often than women.",
+     "sources": [
+      "s1",
+      "s3",
+      "s7"
+     ]
+    },
+    {
+     "text": "Carrying C282Y with H63D, or two copies of H63D, carries a much lower risk of disease.",
+     "sources": [
+      "s1",
+      "s5",
+      "s6"
+     ]
+    },
+    {
+     "text": "A genotype alone does not show iron overload, which is assessed with blood iron tests and sometimes imaging or biopsy.",
+     "sources": [
+      "s8"
+     ]
+    }
+   ],
+   "genotypes": [
+    {
+     "alleles": "rs1800562 GG + rs1799945 CC",
+     "effect": "Neither variant detected; this does not rule out rarer causes of iron overload.",
+     "sources": [
+      "s11",
+      "s12"
+     ],
+     "match": {
+      "rs1800562": "GG",
+      "rs1799945": "CC"
+     }
+    },
+    {
+     "alleles": "rs1800562 AA (C282Y homozygote)",
+     "effect": "Substantially raised risk of iron overload, liver disease and joint problems, with incomplete penetrance.",
+     "sources": [
+      "s1",
+      "s2",
+      "s3"
+     ],
+     "match": {
+      "rs1800562": "AA"
+     }
+    },
+    {
+     "alleles": "rs1800562 AG + rs1799945 CG (C282Y/H63D compound heterozygote)",
+     "effect": "Higher average iron measures and occasional haemochromatosis diagnoses, but documented iron-related disease is uncommon.",
+     "sources": [
+      "s1",
+      "s5",
+      "s6"
+     ],
+     "match": {
+      "rs1800562": "GA",
+      "rs1799945": "CG"
+     }
+    },
+    {
+     "alleles": "rs1799945 GG with rs1800562 GG (H63D homozygote)",
+     "effect": "Few were diagnosed with haemochromatosis and no excess of the studied illnesses was seen in a large UK cohort.",
+     "sources": [
+      "s1"
+     ],
+     "match": {
+      "rs1800562": "GG",
+      "rs1799945": "GG"
+     }
+    },
+    {
+     "alleles": "rs1800562 AG with rs1799945 CC (C282Y carrier)",
+     "effect": "One copy: a carrier, not the genotype associated with haemochromatosis; a large UK cohort found only a few nominal associations.",
+     "sources": [
+      "s1",
+      "s7"
+     ],
+     "match": {
+      "rs1800562": "GA",
+      "rs1799945": "CC"
+     }
+    },
+    {
+     "alleles": "rs1799945 CG with rs1800562 GG (H63D carrier)",
+     "effect": "One copy: not a haemochromatosis genotype; a large UK cohort found only a few nominal associations, some protective.",
+     "sources": [
+      "s1"
+     ],
+     "match": {
+      "rs1800562": "GG",
+      "rs1799945": "CG"
+     }
+    }
+   ],
+   "statistics": [
+    {
+     "label": "C282Y homozygotes: cumulative incidence of haemochromatosis diagnosis by age 80, men",
+     "value": "56.4%",
+     "population": "UK Biobank, European genetic similarity",
+     "source": "s1",
+     "evidence": "with a cumulative incidence of 56.4% at age 80 years"
+    },
+    {
+     "label": "C282Y homozygotes: cumulative incidence of haemochromatosis diagnosis by age 80, women",
+     "value": "40.5%",
+     "population": "UK Biobank",
+     "source": "s1",
+     "evidence": "with a cumulative incidence of 40.5% at age 80 years"
+    },
+    {
+     "label": "Male C282Y homozygotes: liver disease by age 80 vs no HFE variants",
+     "value": "20.3% vs 8.3%",
+     "population": "UK Biobank",
+     "source": "s1",
+     "evidence": "20.3% vs 8.3% had liver disease"
+    },
+    {
+     "label": "Female C282Y homozygotes: liver disease by age 80 vs no HFE variants",
+     "value": "8.9% vs 6.8%",
+     "population": "UK Biobank",
+     "source": "s1",
+     "evidence": "excess incident liver disease (8.9% vs 6.8%"
+    },
+    {
+     "label": "Male C282Y homozygotes: death by age 80 vs no HFE variants",
+     "value": "33.1% vs 25.4%",
+     "population": "UK Biobank",
+     "source": "s1",
+     "evidence": "33.1% died vs 25.4% without"
+    },
+    {
+     "label": "Documented iron-overload-related disease in C282Y homozygotes, men",
+     "value": "28.4% (95% CI 18.8-40.2)",
+     "population": "Australians of northern European descent, about 12 years follow-up",
+     "source": "s3",
+     "evidence": "28.4% (95% confidence interval [CI], 18.8 to 40.2) for men"
+    },
+    {
+     "label": "Documented iron-overload-related disease in C282Y homozygotes, women",
+     "value": "1.2% (95% CI 0.03-6.5)",
+     "population": "Australians of northern European descent",
+     "source": "s3",
+     "evidence": "1.2% (95% CI, 0.03 to 6.5) for women"
+    },
+    {
+     "label": "Estimated lifetime risk of severe liver disease (cirrhosis or liver cancer), male C282Y homozygotes without early treatment",
+     "value": "about 1 in 10",
+     "population": "Review of published data, mainly European ancestry",
+     "source": "s4",
+     "evidence": "roughly 1 in 10 male HFE C282Y homozygotes is likely to develop severe liver disease during his lifetime"
+    },
+    {
+     "label": "Compound heterozygotes: haemochromatosis diagnosis by age 80, men",
+     "value": "5.4%",
+     "population": "UK Biobank",
+     "source": "s1",
+     "evidence": "Haemochromatosis diagnosis cumulative incidence in men with p.C282Y/p.H63D was 5.4% by age 80 years"
+    },
+    {
+     "label": "Compound heterozygotes: haemochromatosis diagnosis by age 80, women",
+     "value": "2.7%",
+     "population": "UK Biobank",
+     "source": "s1",
+     "evidence": "Haemochromatosis cumulative incidence in women with p.C282Y/p.H63D was 2.7% by age 80 years"
+    },
+    {
+     "label": "H63D homozygotes: haemochromatosis diagnosis by age 80, men",
+     "value": "1.9%",
+     "population": "UK Biobank",
+     "source": "s1",
+     "evidence": "Diagnosed haemochromatosis cumulative incidence in men with p.H63D/H63D was 1.9% by age 80 years"
+    },
+    {
+     "label": "H63D homozygotes: haemochromatosis diagnosis by age 80, women",
+     "value": "0.6%",
+     "population": "UK Biobank",
+     "source": "s1",
+     "evidence": "Diagnosed haemochromatosis cumulative incidence in women with p.H63D/H63D was 0.6% by age 80 years"
+    },
+    {
+     "label": "Diagnosis rate in men: C282Y homozygotes vs compound heterozygotes",
+     "value": "24.4% vs 3.5%",
+     "population": "eMERGE medical-record cohort, USA, European ancestry",
+     "source": "s6",
+     "evidence": "The diagnostic rate of HH in males was 24.4% for p.Cys282Tyr homozygotes and 3.5% for compound heterozygotes"
+    },
+    {
+     "label": "Frequency of C282Y homozygosity",
+     "value": "0.6% (1 in 156)",
+     "population": "UK Biobank, European descent",
+     "source": "s2",
+     "evidence": "participants homozygous for p.C282Y (0.6%, or 1 in 156)"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "Although compound heterozygotes might maintain elevated iron indices during middle age, documented iron overload-related disease is rare.",
+     "source": "s5"
+    },
+    {
+     "text": "HFE HC is inherited in an autosomal recessive manner and has low clinical penetrance.",
+     "source": "s7"
+    }
+   ],
+   "caveats": [
+    {
+     "text": "Higher risk is not certainty: penetrance is incomplete and estimates differ with the definition used (blood iron levels, a diagnosis, or organ damage).",
+     "sources": [
+      "s3",
+      "s4",
+      "s7"
+     ]
+    },
+    {
+     "text": "The risk figures come from people of European ancestry.",
+     "sources": [
+      "s1",
+      "s3",
+      "s6"
+     ]
+    },
+    {
+     "text": "Diagnosis figures depend on who gets tested and treated in routine care, and UK Biobank volunteers may not represent the whole population.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Other factors matter: central body fat was associated with higher liver complication rates in C282Y homozygotes.",
+     "sources": [
+      "s9"
+     ]
+    },
+    {
+     "text": "How common the C282Y homozygous genotype is differs a lot by region, being higher in northwest Ireland and the Outer Hebrides than in southern England.",
+     "sources": [
+      "s10"
+     ]
+    },
+    {
+     "text": "Raw genotype data show the two variants without phase; a double heterozygous result is read as the variants being on different chromosome copies.",
+     "sources": [
+      "s6"
+     ]
+    },
+    {
+     "text": "Not finding these two variants does not exclude other genetic or non-genetic causes of high iron.",
+     "sources": [
+      "s8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "type": "study",
+     "authors": "Lucas MR, Atkins JL, Pilling LC, et al.",
+     "title": "HFE genotypes, haemochromatosis diagnosis and clinical outcomes at age 80 years: a prospective cohort study in the UK Biobank.",
+     "journal": "BMJ open",
+     "year": 2024,
+     "pmid": "38479735",
+     "pmcid": "PMC10936495",
+     "doi": "10.1136/bmjopen-2023-081926",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38479735/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s2",
+     "type": "study",
+     "authors": "Pilling LC, Tamosauskaite J, Jones G, et al.",
+     "title": "Common conditions associated with hereditary haemochromatosis genetic variants: cohort study in UK Biobank.",
+     "journal": "BMJ (Clinical research ed.)",
+     "year": 2019,
+     "pmid": "30651232",
+     "pmcid": "PMC6334179",
+     "doi": "10.1136/bmj.k5222",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30651232/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s3",
+     "type": "study",
+     "authors": "Allen KJ, Gurrin LC, Constantine CC, et al.",
+     "title": "Iron-overload-related disease in HFE hereditary hemochromatosis.",
+     "journal": "The New England journal of medicine",
+     "year": 2008,
+     "pmid": "18199861",
+     "pmcid": null,
+     "doi": "10.1056/nejmoa073286",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18199861/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s4",
+     "type": "review",
+     "authors": "Grosse SD, Gurrin LC, Bertalli NA, et al.",
+     "title": "Clinical penetrance in hereditary hemochromatosis: estimates of the cumulative incidence of severe liver disease among HFE C282Y homozygotes.",
+     "journal": "Genetics in medicine : official journal of the American College of Medical Genetics",
+     "year": 2018,
+     "pmid": "28771247",
+     "pmcid": "PMC5797490",
+     "doi": "10.1038/gim.2017.121",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28771247/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s5",
+     "type": "study",
+     "authors": "Gurrin LC, Bertalli NA, Dalton GW, et al.",
+     "title": "HFE C282Y/H63D compound heterozygotes are at low risk of hemochromatosis-related morbidity.",
+     "journal": "Hepatology (Baltimore, Md.)",
+     "year": 2009,
+     "pmid": "19554541",
+     "pmcid": "PMC3763940",
+     "doi": "10.1002/hep.22972",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19554541/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s6",
+     "type": "study",
+     "authors": "Gallego CJ, Burt A, Sundaresan AS, et al.",
+     "title": "Penetrance of Hemochromatosis in HFE Genotypes Resulting in p.Cys282Tyr and p.[Cys282Tyr];[His63Asp] in the eMERGE Network.",
+     "journal": "American journal of human genetics",
+     "year": 2015,
+     "pmid": "26365338",
+     "pmcid": "PMC4596892",
+     "doi": "10.1016/j.ajhg.2015.08.008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26365338/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s7",
+     "type": "review",
+     "authors": "Barton JC, Parker CJ",
+     "title": "HFE-Related Hemochromatosis",
+     "journal": "GeneReviews (University of Washington, Seattle)",
+     "year": 1993,
+     "pmid": "20301613",
+     "pmcid": null,
+     "doi": null,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20301613/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s8",
+     "type": "review",
+     "authors": "European Association for the Study of the Liver",
+     "title": "EASL Clinical Practice Guidelines on haemochromatosis.",
+     "journal": "Journal of hepatology",
+     "year": 2022,
+     "pmid": "35662478",
+     "pmcid": null,
+     "doi": "10.1016/j.jhep.2022.03.033",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35662478/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s9",
+     "type": "study",
+     "authors": "Lucas MR, Pilling LC, Atkins JL, et al.",
+     "title": "Incidence of liver complications with hemochromatosis-associated HFE p.C282Y homozygosity: The role of central adiposity.",
+     "journal": "Hepatology (Baltimore, Md.)",
+     "year": 2025,
+     "pmid": "39178373",
+     "pmcid": "PMC11999091",
+     "doi": "10.1097/hep.0000000000001056",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39178373/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s10",
+     "type": "study",
+     "authors": "Kerr SM, Fletcher BS, Tzoneva G, et al.",
+     "title": "The landscape of hereditary haemochromatosis risk and diagnosis across the British Isles and Ireland.",
+     "journal": "Nature communications",
+     "year": 2026,
+     "pmid": "41633988",
+     "pmcid": "PMC12868708",
+     "doi": "10.1038/s41467-025-65511-7",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41633988/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s11",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation record rs1800562",
+     "journal": "Ensembl REST (GRCh37)",
+     "year": 2026,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/variation/human/rs1800562?content-type=application/json",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s12",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation record rs1799945",
+     "journal": "Ensembl REST (GRCh37)",
+     "year": 2026,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/variation/human/rs1799945?content-type=application/json",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/variants/hfe/protein_hfe_pdb_1a6z.png",
+     "commons_title": "File:Protein HFE PDB 1a6z.png",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Protein_HFE_PDB_1a6z.png",
+     "author": "Emw",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "caption": "Ribbon structure of the human HFE protein rendered from PDB entry 1A6Z; two copies of the complex are shown.",
+     "kind": "molecule"
+    }
+   ]
+  },
+  {
+   "id": "f5",
+   "title": "Factor V Leiden and blood clots",
+   "category": "health",
+   "gene": "F5",
+   "variants": [
+    {
+     "rsid": "rs6025",
+     "chromosome": "1",
+     "position_grch37": 169519049,
+     "ref": "T",
+     "alt": "C",
+     "strand": "forward"
+    }
+   ],
+   "summary": [
+    {
+     "text": "Factor V Leiden is a change in clotting factor V that makes it resist being switched off by activated protein C.",
+     "sources": [
+      "s9",
+      "s1"
+     ]
+    },
+    {
+     "text": "It raises the risk of venous thromboembolism, meaning clots in deep veins or the lungs, much more with two copies than with one.",
+     "sources": [
+      "s1",
+      "s2",
+      "s4"
+     ]
+    },
+    {
+     "text": "Many people with the variant never have a clot.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Age, smoking, body weight, surgery, immobility, pregnancy and oestrogen-containing medicines change the absolute risk considerably.",
+     "sources": [
+      "s1",
+      "s2",
+      "s5"
+     ]
+    }
+   ],
+   "genotypes": [
+    {
+     "alleles": "CC (forward strand)",
+     "effect": "Factor V Leiden not detected; clots can still occur for other reasons.",
+     "sources": [
+      "s1",
+      "s10"
+     ],
+     "match": {
+      "rs6025": "CC"
+     }
+    },
+    {
+     "alleles": "CT (forward strand)",
+     "effect": "One copy of Factor V Leiden: moderately higher risk of a first venous clot.",
+     "sources": [
+      "s1",
+      "s2",
+      "s4"
+     ],
+     "match": {
+      "rs6025": "TC"
+     }
+    },
+    {
+     "alleles": "TT (forward strand)",
+     "effect": "Two copies: much higher risk of venous clots than non-carriers, though not a certainty.",
+     "sources": [
+      "s1",
+      "s2",
+      "s4"
+     ],
+     "match": {
+      "rs6025": "TT"
+     }
+    }
+   ],
+   "statistics": [
+    {
+     "label": "Odds ratio for first venous thromboembolism, one copy",
+     "value": "4.22 (95% CI 3.35-5.32)",
+     "population": "Pooled case-control and cohort studies, adults",
+     "source": "s4",
+     "evidence": "OR = 4.22; 95 % CI: 3.35-5.32"
+    },
+    {
+     "label": "Odds ratio for first venous thromboembolism, two copies",
+     "value": "11.45 (95% CI 6.79-19.29)",
+     "population": "Pooled case-control and cohort studies, adults",
+     "source": "s4",
+     "evidence": "OR = 11.45; 95 %CI: 6.79-19.29"
+    },
+    {
+     "label": "Hazard ratio for venous thromboembolism, one and two copies",
+     "value": "2.7 and 18",
+     "population": "Danish adult general population, 23 years follow-up",
+     "source": "s2",
+     "evidence": "2.7 (95% CI, 1.8 to 3.8) and 18 (CI, 4.1 to 41)"
+    },
+    {
+     "label": "Remaining lifetime risk of venous thromboembolism from age 45, one copy",
+     "value": "17.1% (all participants: 8.1%)",
+     "population": "US ARIC cohort",
+     "source": "s3",
+     "evidence": "heterozygous for the factor V Leiden (17.1%)"
+    },
+    {
+     "label": "Remaining lifetime risk of venous thromboembolism from age 45, all participants",
+     "value": "8.1% (95% CI 7.1-8.7)",
+     "population": "US ARIC cohort",
+     "source": "s3",
+     "evidence": "the remaining lifetime risk of venous thromboembolism in ARIC was 8.1% (95% confidence interval, 7.1-8.7)"
+    },
+    {
+     "label": "Lowest absolute 10-year risk (non-smokers under 40, BMI under 25), one and two copies",
+     "value": "0.7% and 3%",
+     "population": "Danish adults",
+     "source": "s2",
+     "evidence": "0.7% (CI, 0.5% to 1.0%) and 3% (CI, 1% to 8%)"
+    },
+    {
+     "label": "Highest absolute 10-year risk (smokers over 60, BMI over 30), one and two copies",
+     "value": "10% and 51% (wide uncertainty for two copies)",
+     "population": "Danish adults",
+     "source": "s2",
+     "evidence": "10% (CI, 7% to 14%) and 51% (CI, 13% to 100%)"
+    },
+    {
+     "label": "Annual incidence of venous thromboembolism in carriers without symptoms who are relatives of patients",
+     "value": "0.58% (95% CI 0.26-1.10)",
+     "population": "Dutch families, mostly one copy",
+     "source": "s5",
+     "evidence": "an annual incidence of 0.58% (95% CI, 0.26% to 1.10%)"
+    },
+    {
+     "label": "Annual incidence during oral contraceptive use in such carriers",
+     "value": "1.8% per year of use",
+     "population": "Dutch families",
+     "source": "s5",
+     "evidence": "1.8% (CI, 0.4% to 5.2%) per year of oral contraceptive use"
+    },
+    {
+     "label": "Relative risk of a repeat clot, one copy vs none, after a first clot",
+     "value": "1.46 (95% CI 1.31-1.64)",
+     "population": "Prospective cohorts of patients",
+     "source": "s6",
+     "evidence": "The overall RR was 1.46 (95% CI: 1.31, 1.64)"
+    },
+    {
+     "label": "Frequency of one and two copies",
+     "value": "7.7% and 0.2%",
+     "population": "Danish general population controls",
+     "source": "s8",
+     "evidence": "Prevalences of FVL heterozygotes and homozygotes in control subjects from the general population were 7.7% and 0.2%."
+    }
+   ],
+   "quotes": [
+    {
+     "text": "Many individuals with the factor V Leiden variant never develop thrombosis.",
+     "source": "s1"
+    },
+    {
+     "text": "The absolute annual incidence of spontaneous venous thromboembolism in asymptomatic carriers of the factor V Leiden mutation is low",
+     "source": "s5"
+    }
+   ],
+   "caveats": [
+    {
+     "text": "Higher risk is not certainty, and a negative result does not mean a person cannot have a clot.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "On the GRCh37 reference genome the reference base at this position is T, the Leiden allele; C is the common non-Leiden allele, so 'reference' does not mean 'normal' here.",
+     "sources": [
+      "s10"
+     ]
+    },
+    {
+     "text": "Many papers write the variant as G1691A or c.1601G>A on the gene's own strand; on the forward genome strand this corresponds to C to T.",
+     "sources": [
+      "s1",
+      "s10"
+     ]
+    },
+    {
+     "text": "Absolute risks depend strongly on age, smoking, weight and family history, and the family-based figures may not apply to people without affected relatives.",
+     "sources": [
+      "s2",
+      "s5"
+     ]
+    },
+    {
+     "text": "Homozygotes are rare, so their estimates have wide uncertainty; one family-based study did not find a high risk of repeat clots in this group.",
+     "sources": [
+      "s2",
+      "s7"
+     ]
+    },
+    {
+     "text": "The Copenhagen City Heart Study and its meta-analyses did not establish a link with heart attack or ischaemic stroke in general.",
+     "sources": [
+      "s8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "type": "review",
+     "authors": "Pastori D, Menichelli D, Valeriani E, et al.",
+     "title": "Factor V Leiden Thrombophilia",
+     "journal": "GeneReviews (University of Washington, Seattle)",
+     "year": 1993,
+     "pmid": "20301542",
+     "pmcid": null,
+     "doi": null,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20301542/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s2",
+     "type": "study",
+     "authors": "Juul K, Tybjaerg-Hansen A, Schnohr P, et al.",
+     "title": "Factor V Leiden and the risk for venous thromboembolism in the adult Danish population.",
+     "journal": "Annals of internal medicine",
+     "year": 2004,
+     "pmid": "14996674",
+     "pmcid": null,
+     "doi": "10.7326/0003-4819-140-5-200403020-00008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/14996674/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s3",
+     "type": "study",
+     "authors": "Bell EJ, Lutsey PL, Basu S, et al.",
+     "title": "Lifetime Risk of Venous Thromboembolism in Two Cohort Studies.",
+     "journal": "The American journal of medicine",
+     "year": 2016,
+     "pmid": "26597668",
+     "pmcid": "PMC4771407",
+     "doi": "10.1016/j.amjmed.2015.10.014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26597668/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s4",
+     "type": "meta-analysis",
+     "authors": "Simone B, De Stefano V, Leoncini E, et al.",
+     "title": "Risk of venous thromboembolism associated with single and combined effects of Factor V Leiden, Prothrombin 20210A and Methylenetethraydrofolate reductase C677T: a meta-analysis involving over 11,000 cases and 21,000 controls.",
+     "journal": "European journal of epidemiology",
+     "year": 2013,
+     "pmid": "23900608",
+     "pmcid": "PMC3935237",
+     "doi": "10.1007/s10654-013-9825-8",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23900608/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s5",
+     "type": "study",
+     "authors": "Middeldorp S, Meinardi JR, Koopman MM, et al.",
+     "title": "A prospective study of asymptomatic carriers of the factor V Leiden mutation to determine the incidence of venous thromboembolism.",
+     "journal": "Annals of internal medicine",
+     "year": 2001,
+     "pmid": "11529695",
+     "pmcid": null,
+     "doi": "10.7326/0003-4819-135-5-200109040-00008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11529695/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s6",
+     "type": "meta-analysis",
+     "authors": "Eppenberger D, Nilius H, Anagnostelis B, et al.",
+     "title": "Current Knowledge on Factor V Leiden Mutation as a Risk Factor for Recurrent Venous Thromboembolism: A Systematic Review and Meta-Analysis.",
+     "journal": "Frontiers in cardiovascular medicine",
+     "year": 2022,
+     "pmid": "35463779",
+     "pmcid": "PMC9021545",
+     "doi": "10.3389/fcvm.2022.883986",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35463779/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s7",
+     "type": "study",
+     "authors": "Lijfering WM, Middeldorp S, Veeger NJ, et al.",
+     "title": "Risk of recurrent venous thrombosis in homozygous carriers and double heterozygous carriers of factor V Leiden and prothrombin G20210A.",
+     "journal": "Circulation",
+     "year": 2010,
+     "pmid": "20368522",
+     "pmcid": null,
+     "doi": "10.1161/circulationaha.109.906347",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20368522/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s8",
+     "type": "meta-analysis",
+     "authors": "Juul K, Tybjaerg-Hansen A, Steffensen R, et al.",
+     "title": "Factor V Leiden: The Copenhagen City Heart Study and 2 meta-analyses.",
+     "journal": "Blood",
+     "year": 2002,
+     "pmid": "12070000",
+     "pmcid": null,
+     "doi": "10.1182/blood-2002-01-0111",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12070000/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s9",
+     "type": "review",
+     "authors": "Yusuf M, Gupta A, Kumar A, et al.",
+     "title": "Mechanism and pathophysiology of activated protein C-related factor V leiden in venous thrombosis.",
+     "journal": "Asian journal of transfusion science",
+     "year": 2012,
+     "pmid": "22623845",
+     "pmcid": "PMC3353632",
+     "doi": "10.4103/0973-6247.95053",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22623845/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s10",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation record rs6025",
+     "journal": "Ensembl REST (GRCh37)",
+     "year": 2026,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/variation/human/rs6025?content-type=application/json",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/variants/f5/factor_v_leiden.jpg",
+     "commons_title": "File:Factor V Leiden.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Factor_V_Leiden.jpg",
+     "author": "Padda J, Khalid K, Mohan A, Pokhriyal S, Batra N, Hitawala G, Cooper AC, Jean-Charles G",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "caption": "Simplified diagram: activated protein C normally degrades factor V (activated factor Va), while the Leiden form resists this, favouring clot formation.",
+     "kind": "diagram"
+    }
+   ]
+  },
+  {
+   "id": "tcf7l2",
+   "title": "TCF7L2 and type 2 diabetes",
+   "category": "health",
+   "gene": "TCF7L2",
+   "variants": [
+    {
+     "rsid": "rs7903146",
+     "chromosome": "10",
+     "position_grch37": 114758349,
+     "ref": "C",
+     "alt": "T",
+     "strand": "forward"
+    }
+   ],
+   "summary": [
+    {
+     "text": "The T allele of rs7903146 in the TCF7L2 gene is one of the best replicated common genetic risk factors for type 2 diabetes.",
+     "sources": [
+      "s6",
+      "s1"
+     ]
+    },
+    {
+     "text": "The effect of each copy is modest, and body weight and other metabolic factors strongly change the risk.",
+     "sources": [
+      "s1",
+      "s3"
+     ]
+    },
+    {
+     "text": "Studies link the risk allele to reduced insulin secretion rather than to insulin resistance.",
+     "sources": [
+      "s4",
+      "s5"
+     ]
+    }
+   ],
+   "genotypes": [
+    {
+     "alleles": "CC (forward strand)",
+     "effect": "Lowest risk of the three genotypes; type 2 diabetes is still possible.",
+     "sources": [
+      "s1",
+      "s3",
+      "s7"
+     ],
+     "match": {
+      "rs7903146": "CC"
+     }
+    },
+    {
+     "alleles": "CT (forward strand)",
+     "effect": "Somewhat higher risk than CC.",
+     "sources": [
+      "s1",
+      "s3"
+     ],
+     "match": {
+      "rs7903146": "CT"
+     }
+    },
+    {
+     "alleles": "TT (forward strand)",
+     "effect": "Highest risk of the three, still far from certain.",
+     "sources": [
+      "s1",
+      "s3",
+      "s4"
+     ],
+     "match": {
+      "rs7903146": "TT"
+     }
+    }
+   ],
+   "statistics": [
+    {
+     "label": "Odds ratio for type 2 diabetes per T allele",
+     "value": "1.35 (95% CI 1.31-1.39)",
+     "population": "Meta-analysis, multiple populations",
+     "source": "s1",
+     "evidence": "allele model (OR = 1.35, CI = 1.31-1.39"
+    },
+    {
+     "label": "Odds ratio, CT vs CC",
+     "value": "1.34 (1.28-1.39)",
+     "population": "Meta-analysis, multiple populations",
+     "source": "s1",
+     "evidence": "additive model(CT vs CC) (OR = 1.34, CI = 1.28-1.39"
+    },
+    {
+     "label": "Odds ratio, TT vs CC",
+     "value": "1.81 (1.69-1.94)",
+     "population": "Meta-analysis, multiple populations",
+     "source": "s1",
+     "evidence": "additive model(TT vs CC) (OR = 1.81, CI = 1.69-1.94"
+    },
+    {
+     "label": "9-year cumulative incidence of type 2 diabetes: CC, CT, TT",
+     "value": "9.7%, 11.3%, 13.6%",
+     "population": "White adults without diabetes at start, US ARIC cohort",
+     "source": "s3",
+     "evidence": "9.7% (8.8-10.6) vs. 11.3% (10.2-12.4) and 13.6% (11.1-16.1), respectively, in Caucasians"
+    },
+    {
+     "label": "Hazard ratio for progression from impaired glucose tolerance to diabetes, TT vs CC, about 3 years",
+     "value": "1.55 (95% CI 1.20-2.01)",
+     "population": "US Diabetes Prevention Program (high-risk adults)",
+     "source": "s4",
+     "evidence": "hazard ratio, 1.55; 95 percent confidence interval, 1.20 to 2.01"
+    },
+    {
+     "label": "Hazard ratio, TT vs CC, in the metformin and lifestyle-intervention groups",
+     "value": "1.62 (metformin), 1.15 (lifestyle); interaction not significant",
+     "population": "Diabetes Prevention Program",
+     "source": "s4",
+     "evidence": "hazard ratios, 1.62 and 1.15, respectively"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "The risk-conferring genotypes in TCF7L2 are associated with impaired beta-cell function but not with insulin resistance.",
+     "source": "s4"
+    },
+    {
+     "text": "TCF7L2 is the most potent locus for type 2 diabetes (T2D) risk",
+     "source": "s6"
+    }
+   ],
+   "caveats": [
+    {
+     "text": "Higher risk is not certainty: in the ARIC cohort most TT carriers did not develop diabetes during nine years of follow-up.",
+     "sources": [
+      "s3"
+     ]
+    },
+    {
+     "text": "Absolute risk figures here are for specific groups and time spans, not lifetime risks.",
+     "sources": [
+      "s3",
+      "s4"
+     ]
+    },
+    {
+     "text": "The ARIC abstract's figures for African American participants appear internally inconsistent, so they are not reported here.",
+     "sources": [
+      "s3"
+     ]
+    },
+    {
+     "text": "The meta-analysis combines different study designs and populations, and allele frequency differs between populations.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Body weight and other metabolic factors strongly modify the risk.",
+     "sources": [
+      "s3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "type": "meta-analysis",
+     "authors": "Ding W, Xu L, Zhang L, et al.",
+     "title": "Meta-analysis of association between TCF7L2 polymorphism rs7903146 and type 2 diabetes mellitus.",
+     "journal": "BMC medical genetics",
+     "year": 2018,
+     "pmid": "29514658",
+     "pmcid": "PMC5842570",
+     "doi": "10.1186/s12881-018-0553-5",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29514658/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s3",
+     "type": "study",
+     "authors": "Yan Y, North KE, Ballantyne CM, et al.",
+     "title": "Transcription factor 7-like 2 (TCF7L2) polymorphism and context-specific risk of type 2 diabetes in African American and Caucasian adults: the Atherosclerosis Risk in Communities study.",
+     "journal": "Diabetes",
+     "year": 2009,
+     "pmid": "18931037",
+     "pmcid": "PMC2606888",
+     "doi": "10.2337/db08-0569",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18931037/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s4",
+     "type": "study",
+     "authors": "Florez JC, Jablonski KA, Bayley N, et al.",
+     "title": "TCF7L2 polymorphisms and progression to diabetes in the Diabetes Prevention Program.",
+     "journal": "The New England journal of medicine",
+     "year": 2006,
+     "pmid": "16855264",
+     "pmcid": "PMC1762036",
+     "doi": "10.1056/nejmoa062418",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16855264/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s5",
+     "type": "study",
+     "authors": "Lyssenko V, Lupi R, Marchetti P, et al.",
+     "title": "Mechanisms by which common variants in the TCF7L2 gene increase risk of type 2 diabetes.",
+     "journal": "The Journal of clinical investigation",
+     "year": 2007,
+     "pmid": "17671651",
+     "pmcid": "PMC1934596",
+     "doi": "10.1172/jci30706",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17671651/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s6",
+     "type": "review",
+     "authors": "Del Bosque-Plata L, Martínez-Martínez E, Espinoza-Camacho MÁ, et al.",
+     "title": "The Role of TCF7L2 in Type 2 Diabetes.",
+     "journal": "Diabetes",
+     "year": 2021,
+     "pmid": "34016596",
+     "pmcid": "PMC8275893",
+     "doi": "10.2337/db20-0573",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34016596/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "id": "s7",
+     "type": "database",
+     "authors": "Ensembl",
+     "title": "Ensembl GRCh37 variation record rs7903146",
+     "journal": "Ensembl REST (GRCh37)",
+     "year": 2026,
+     "pmid": null,
+     "pmcid": null,
+     "doi": null,
+     "url": "https://grch37.rest.ensembl.org/variation/human/rs7903146?content-type=application/json",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/variants/tcf7l2/protein_tcf7l2_pdb_1jdh.png",
+     "commons_title": "File:Protein TCF7L2 PDB 1jdh.png",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Protein_TCF7L2_PDB_1jdh.png",
+     "author": "Emw",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "caption": "Crystal structure (PDB 1JDH) of beta-catenin bound to a part of the TCF7L2 (hTCF-4) protein; the large helical body is beta-catenin.",
+     "kind": "molecule"
+    }
+   ]
+  }
+ ]
+}
