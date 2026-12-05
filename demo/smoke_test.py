@@ -6,12 +6,14 @@
 #              download credentials from the captured email, downloads the
 #              results and compares every user call with the expected merge.
 #              Checks the dashboard still opens right after a download and after
-#              the download limit is spent. Then checks that a genome file on shifted positions, standing in
-#              for another genome build, is refused. Standard library only.
+#              the download limit is spent. Then checks that a genome file on
+#              shifted positions, standing in for another genome build, is
+#              refused, and that two queued jobs do not overlap. Standard
+#              library only.
 # Author: Matt Barham
 # Created: 2026-11-26
-# Modified: 2026-12-04
-# Version: 1.3.0
+# Modified: 2026-12-05
+# Version: 1.4.0
 # ==============================================================================
 
 import collections
@@ -26,6 +28,7 @@ import urllib.parse
 import urllib.request
 import uuid
 import zipfile
+from datetime import datetime
 from pathlib import Path
 
 BASE = "http://proxy"
@@ -220,6 +223,24 @@ def check_insights_past_download_limit(job_id: str, query: str, password: str) -
     print("Downloads stop at the limit; the dashboard stays open")
 
 
+def check_jobs_run_one_at_a_time() -> None:
+    """Each job holds its whole input in memory, so the worker must not overlap them"""
+    jobs = [submit_job(), submit_job()]
+    statuses = []
+    for job_id in jobs:
+        status = wait_for("a queued job", lambda: job_finished(job_id), JOB_TIMEOUT_SECONDS)
+        assert status == "completed", f"Job {status}"
+        statuses.append(get_json(f"{API}/jobs/{job_id}/status"))
+    first, second = sorted(statuses, key=lambda s: parse_time(s["started_at"]))
+    assert parse_time(second["started_at"]) >= parse_time(first["completed_at"]), (
+        f"Jobs overlapped: {second['started_at']} is before {first['completed_at']}"
+    )
+
+
+def parse_time(value: str) -> datetime:
+    return datetime.fromisoformat(value)
+
+
 def main() -> None:
     wait_for("the API", lambda: request(f"{API}/ready")[0] == 200, 120)
     job_id = submit_job()
@@ -244,6 +265,7 @@ def main() -> None:
     check_insights_after_download(query)
     check_insights_past_download_limit(job_id, query, password)
     check_wrong_build_is_refused()
+    check_jobs_run_one_at_a_time()
     print("Demo smoke test passed")
 
 

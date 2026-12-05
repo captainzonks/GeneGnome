@@ -7,8 +7,8 @@ ROADMAP.md - Known defects and planned work
 Description: What is wrong or missing in GeneGnome today, in priority order
 Author: Matt Barham
 Created: 2026-11-26
-Modified: 2026-12-02
-Version: 1.4.2
+Modified: 2026-12-05
+Version: 1.4.3
 ==============================================================================
 Document Type: Reference
 Audience: Developer, Operator
@@ -56,6 +56,8 @@ implemented.
 
 ## 6. Smaller defects
 
+- [ ] Lower the worker's peak memory (about 10GB or more per job): parse input
+      one chromosome at a time and store the 51 samples of a variant compactly
 - [ ] The web form offers no SQLite output, which the API supports
 - [ ] The quality threshold (API-only, default R² ≥ 0.9) tests the reference
       panel's R², not the user's imputation R², so it never removes a variant

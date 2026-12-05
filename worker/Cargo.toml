@@ -4,8 +4,8 @@
 # Description: Rust dependencies for genetics processing worker
 # Author: Matt Barham
 # Created: 2025-11-06
-# Modified: 2026-09-08
-# Version: 1.4.0
+# Modified: 2026-12-05
+# Version: 1.5.0
 # ==============================================================================
 # Security: All versions pinned to latest stable releases (no RC/alpha/beta)
 # Review Date: 2025-11-06
@@ -24,6 +24,11 @@ rust-version = "1.100.0"
 # ==============================================================================
 [dependencies]
 tokio = { version = "1.48.0", features = ["full"] }
+
+# ==============================================================================
+# PROCESS MEMORY (malloc_trim after each job)
+# ==============================================================================
+libc = "0.2.191"
 
 # ==============================================================================
 # DATABASE
