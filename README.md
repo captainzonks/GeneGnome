@@ -8,8 +8,8 @@ Description: Overview, architecture, deployment, security model, and measured
              performance for the GeneGnome genetic data processing platform
 Author: Matt Barham
 Created: 2025-11-22
-Modified: 2026-12-03
-Version: 1.7.6
+Modified: 2026-12-04
+Version: 1.7.7
 ==============================================================================
 Document Type: Reference
 Audience: Developer, Operator
@@ -377,7 +377,8 @@ size limits and retention, per-container memory and CPU limits.
 4. **Receive email** — download link and password on completion
 5. **Download** — a ZIP containing the formats you selected (Parquet, VCF,
    SQLite), plus `pgs_scores.csv` if you uploaded scores
-6. **Explore** — visualization dashboard for the processed job, with a variant review page
+6. **Explore** — visualization dashboard for the processed job, with a variant
+   review page; it stays available after the downloads are used up
 7. **Manage** — look up jobs, resend email, or delete data
 
 **On the download ZIP:** the archive is written with

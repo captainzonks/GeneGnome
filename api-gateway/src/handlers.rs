@@ -4,8 +4,8 @@
 // Description: HTTP request handlers for genetics API endpoints
 // Author: Matt Barham
 // Created: 2025-11-06
-// Modified: 2026-11-26
-// Version: 1.2.0
+// Modified: 2026-12-04
+// Version: 1.2.1
 // ==============================================================================
 
 use axum::{
@@ -1222,13 +1222,25 @@ fn forget_attempts(redis: &redis::Client, scope: Scope, job_id: Uuid) {
     }
 }
 
+/// What the emailed token and password are being used for
+#[derive(Debug, Clone, Copy, PartialEq)]
+enum Access {
+    /// Fetching the result archive
+    Download,
+    /// Reading the dashboard data
+    Insights,
+}
+
 /// Validate download credentials (token + password) against the database.
 ///
-/// Validates status, expiry, download limit, rate limit, guess limit and password.
+/// Validates status, expiry, guess limit and password. Downloads are also
+/// refused past the job's download limit and shortly after the previous one;
+/// neither applies to the dashboard, which the download page links to.
 /// Does NOT increment download_attempts (caller decides whether to count the access).
 async fn validate_download_credentials(
     token: &str,
     password: &str,
+    access: Access,
     pool: &sqlx::PgPool,
     redis: &redis::Client,
 ) -> Result<ValidatedJob, AppError> {
@@ -1294,7 +1306,7 @@ async fn validate_download_credentials(
         return Err(AppError::BadRequest("Download link expired".to_string()));
     }
 
-    if job.download_attempts >= job.max_download_attempts {
+    if access == Access::Download && job.download_attempts >= job.max_download_attempts {
         let _ = record_download_attempt(
             pool,
             job_id,
@@ -1312,7 +1324,9 @@ async fn validate_download_credentials(
         ));
     }
 
-    if let Some(last_attempt) = job.last_download_attempt {
+    if access == Access::Download
+        && let Some(last_attempt) = job.last_download_attempt
+    {
         let since_last = Utc::now().signed_duration_since(last_attempt);
         if since_last.num_seconds() < 20 {
             let _ = record_download_attempt(
@@ -1402,9 +1416,14 @@ pub async fn download_results(
         &token[..8.min(token.len())]
     );
 
-    let validated =
-        validate_download_credentials(&token, &password, state.db_pool(), state.redis_client())
-            .await?;
+    let validated = validate_download_credentials(
+        &token,
+        &password,
+        Access::Download,
+        state.db_pool(),
+        state.redis_client(),
+    )
+    .await?;
     let job_id = validated.id;
 
     // Increment download attempts (downloads are destructive -- count them)
@@ -1541,9 +1560,14 @@ pub async fn get_visualization(
         .password
         .ok_or_else(|| AppError::BadRequest("Password required".to_string()))?;
 
-    let validated =
-        validate_download_credentials(&token, &password, state.db_pool(), state.redis_client())
-            .await?;
+    let validated = validate_download_credentials(
+        &token,
+        &password,
+        Access::Insights,
+        state.db_pool(),
+        state.redis_client(),
+    )
+    .await?;
 
     let viz_data = validated
         .metadata
