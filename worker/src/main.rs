@@ -4,8 +4,8 @@
 // Description: Background worker that processes genetics jobs from Redis queue
 // Author: Matt Barham
 // Created: 2025-11-06
-// Modified: 2026-11-26
-// Version: 1.1.0
+// Modified: 2026-12-05
+// Version: 1.2.0
 // ==============================================================================
 
 use anyhow::{Context, Result};
@@ -25,6 +25,7 @@ use zip::{ZipWriter, write::SimpleFileOptions};
 mod db;
 mod email;
 mod job_processor;
+mod memory;
 mod queue;
 mod security;
 
@@ -202,20 +203,9 @@ impl Worker {
                 Ok(Some(payload)) => {
                     info!("Received job: {}", payload.job_id);
 
-                    // Process job in background (don't block queue)
-                    let worker = self.clone();
-                    tokio::spawn(async move {
-                        let job_id = payload.job_id;
-                        let session = payload.upload_session_id.clone();
-                        if let Err(e) = worker.process_job(payload).await {
-                            error!("Job processing failed: {}", e);
-                        }
-                        // Inputs are not needed again, whether or not the job succeeded
-                        let volume = &worker.encrypted_volume_path;
-                        if let Err(e) = wipe_inputs(volume, job_id, session.as_deref()).await {
-                            error!("Failed to wipe inputs of job {}: {:#}", job_id, e);
-                        }
-                    });
+                    // One job at a time: each holds its whole input in memory.
+                    // The rest wait in the Redis queue.
+                    self.handle_job(payload).await;
                 }
                 Ok(None) => {
                     // No jobs in queue, wait a bit
@@ -226,6 +216,37 @@ impl Worker {
                     tokio::time::sleep(Duration::from_secs(5)).await;
                 }
             }
+        }
+    }
+
+    /// Run one dequeued job, then clean up its inputs and memory
+    async fn handle_job(&self, payload: JobPayload) {
+        let job_id = payload.job_id;
+        let session = payload.upload_session_id.clone();
+        if let Err(e) = memory::reset_peak() {
+            warn!("{:#}", e);
+        }
+
+        // Awaited in its own task, so that a panic ends the job and not the worker
+        let worker = self.clone();
+        match tokio::spawn(async move { worker.process_job(payload).await }).await {
+            Ok(Ok(())) => {}
+            Ok(Err(e)) => error!("Job processing failed: {}", e),
+            Err(e) => error!("Job {} stopped unexpectedly: {}", job_id, e),
+        }
+        // Inputs are not needed again, whether or not the job succeeded
+        let volume = &self.encrypted_volume_path;
+        if let Err(e) = wipe_inputs(volume, job_id, session.as_deref()).await {
+            error!("Failed to wipe inputs of job {}: {:#}", job_id, e);
+        }
+
+        memory::release_free_memory();
+        match memory::usage() {
+            Ok(usage) => info!(
+                "Job {} memory: peak resident {} MiB; now {} MiB resident, {} MiB swapped",
+                job_id, usage.peak_resident, usage.resident, usage.swapped
+            ),
+            Err(e) => warn!("{:#}", e),
         }
     }
 

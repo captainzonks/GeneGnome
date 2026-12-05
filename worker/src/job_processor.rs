@@ -4,8 +4,8 @@
 // Description: Execute genetics processor on uploaded files
 // Author: Matt Barham
 // Created: 2025-11-06
-// Modified: 2026-12-03
-// Version: 1.4.0
+// Modified: 2026-12-05
+// Version: 1.4.1
 // ==============================================================================
 
 use anyhow::{Context, Result};
@@ -376,7 +376,7 @@ impl JobProcessor {
     /// Merge and stream output chromosome-by-chromosome (memory-efficient)
     ///
     /// This method processes chromosomes one at a time, writing output immediately
-    /// to avoid accumulating all 22 chromosomes in memory (~31GB).
+    /// to avoid accumulating the merged data of all 22 chromosomes in memory.
     async fn merge_and_stream_chromosomes(
         &self,
         genome_data: &[Genome23Record],
@@ -545,7 +545,6 @@ impl JobProcessor {
         info!("════════════════════════════════════════════════════════════════");
         info!("All 22 chromosomes processed successfully!");
         info!("Total: {} variants × 51 samples", total_variants);
-        info!("Peak memory: ~2-3GB (one chromosome at a time)");
         info!("════════════════════════════════════════════════════════════════");
 
         // Finalize streaming output (close files, write metadata, create indexes)
@@ -574,7 +573,6 @@ impl JobProcessor {
             "Visualization summary: {} variants across {} chromosomes",
             viz_summary.total_variants, viz_summary.chromosomes_processed
         );
-        info!("Memory efficient: Never held more than 1 chromosome in memory");
         info!("════════════════════════════════════════════════════════════════");
 
         Ok((output_paths, viz_summary))

@@ -8,8 +8,8 @@ Description: Overview, architecture, deployment, security model, and measured
              performance for the GeneGnome genetic data processing platform
 Author: Matt Barham
 Created: 2025-11-22
-Modified: 2026-12-04
-Version: 1.7.7
+Modified: 2026-12-05
+Version: 1.7.8
 ==============================================================================
 Document Type: Reference
 Audience: Developer, Operator
@@ -121,8 +121,11 @@ Full policy in [PRIVACY.md](PRIVACY.md).
   each variant's imputation quality in the reference panel
 - **Polygenic score pass-through** — an uploaded score table is written to
   `pgs_scores.csv` and, with SQLite output, to the score tables
-- **Concurrent jobs** — each dequeued job is spawned as its own Tokio task.
-  There is no concurrency cap; bound it with container resource limits.
+- **One job at a time** — the worker finishes a job before taking the next;
+  the others wait in the Redis queue
+- **Memory** — a full job needs about 10GB (see [Memory](#memory)). After each
+  job the worker returns freed memory to the operating system with
+  `malloc_trim`, and logs the job's peak
 
 ### Interface
 
@@ -273,7 +276,8 @@ listens on localhost only.
 - R — required once, to convert the reference panel to SQLite
 - 100GB+ storage for the encrypted volume; the reference database alone is
   ~4.7GB
-- 16GB+ RAM and 4+ cores recommended
+- 32GB RAM and 4+ cores recommended; a full job needs more than 10GB for the
+  worker alone
 
 ### Quick Start
 
@@ -469,7 +473,6 @@ full 5.9M-variant reference panel merged across 51 samples, on a Ryzen 5600X
 | Metric | R pipeline | GeneGnome |
 |---|---|---|
 | Wall clock | ~120 min | ~2 min |
-| Peak memory | ~40 GB | ~2 GB |
 | Parallelism | single core | multi-core |
 
 This is **one measurement of one dataset**, not a benchmark suite. There is no
@@ -479,6 +482,27 @@ and the R script and comparison tooling live under the gitignored
 Read the numbers as an order-of-magnitude result for this workload rather than
 a general speedup factor, and do not extrapolate them to smaller inputs. The
 code has changed substantially since that run, and it has not been repeated.
+That record also gives peak memory figures; they do not describe the current
+worker, so use the ones below.
+
+### Memory
+
+Measured on 2026-12-05 with synthetic data at full-genome size (11.7M imputed
+records, a 5.9M-variant panel, Parquet and merged VCF output), using the
+library's parser, panel reader, merge and writers inside the worker image:
+
+| Point | Worker process, resident |
+|---|---|
+| Input files parsed | ~2.4 GB |
+| Peak during the merge | ~10 GB |
+| Job finished, before releasing | ~7.5–8 GB |
+| After `malloc_trim` | under 100 MB |
+
+The container's total, which includes file cache, peaked at about 13 GB. These
+are two runs of a synthetic job, and the probe is not committed. Real jobs can
+need more: after one real job, an earlier version without `malloc_trim` was
+still holding about 19 GB, resident and swapped, which the synthetic runs do not
+reproduce. The Compose file limits the worker to 16GB of RAM.
 
 Output sizes from the same run:
 
