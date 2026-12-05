@@ -5,12 +5,13 @@
 # Description: Submits the synthetic files through the web proxy, reads the
 #              download credentials from the captured email, downloads the
 #              results and compares every user call with the expected merge.
-#              Then checks that a genome file on shifted positions, standing in
+#              Checks the dashboard still opens right after a download and after
+#              the download limit is spent. Then checks that a genome file on shifted positions, standing in
 #              for another genome build, is refused. Standard library only.
 # Author: Matt Barham
 # Created: 2026-11-26
-# Modified: 2026-11-30
-# Version: 1.1.0
+# Modified: 2026-12-04
+# Version: 1.3.0
 # ==============================================================================
 
 import collections
@@ -33,6 +34,8 @@ MAIL = "http://mailpit:8025/api/v1"
 INPUTS = Path("/data")
 EMAIL = "demo@example.com"
 JOB_TIMEOUT_SECONDS = 600
+DOWNLOAD_LIMIT = 5  # max_download_attempts default in database/init.sql
+DOWNLOAD_COOLDOWN_SECONDS = 20
 
 
 def request(url: str, data: bytes | None = None, headers: dict | None = None):
@@ -186,6 +189,37 @@ def check_wrong_build_is_refused() -> None:
     print("Shifted genome file refused")
 
 
+def check_insights_after_download(query: str) -> None:
+    """The download page links straight to the dashboard, so the download
+    cooldown must hold back a second download only."""
+    code, body = request(f"{API}/visualization?{query}")
+    assert code == 200, f"Dashboard after download returned {code}: {body[:300]!r}"
+    code, body = request(f"{API}/download?{query}")
+    assert code == 400, f"Immediate second download returned {code}"
+    assert b"please wait" in body, f"Unexpected refusal: {body[:300]!r}"
+    print("Dashboard opens right after a download; a second download waits")
+
+
+def check_insights_past_download_limit(job_id: str, query: str, password: str) -> None:
+    """Spending every download must not close the dashboard."""
+    for number in range(2, DOWNLOAD_LIMIT + 1):
+        time.sleep(DOWNLOAD_COOLDOWN_SECONDS + 1)
+        code, body = request(f"{API}/download?{query}")
+        assert code == 200, f"Download {number} returned {code}: {body[:300]!r}"
+    time.sleep(DOWNLOAD_COOLDOWN_SECONDS + 1)
+    code, body = request(f"{API}/download?{query}")
+    assert code == 400, f"Download past the limit returned {code}"
+    assert b"Maximum download attempts" in body, f"Unexpected: {body[:300]!r}"
+
+    by_job = urllib.parse.urlencode({"password": password})
+    for url in (
+        f"{API}/jobs/{job_id}/visualization?{by_job}",
+        f"{API}/visualization?{query}",
+    ):
+        assert get_json(url)["chromosomes_processed"] == 22
+    print("Downloads stop at the limit; the dashboard stays open")
+
+
 def main() -> None:
     wait_for("the API", lambda: request(f"{API}/ready")[0] == 200, 120)
     job_id = submit_job()
@@ -207,6 +241,8 @@ def main() -> None:
     code, archive = request(f"{API}/download?{query}")
     assert code == 200, f"Download returned {code}: {archive[:300]!r}"
     check_results(archive)
+    check_insights_after_download(query)
+    check_insights_past_download_limit(job_id, query, password)
     check_wrong_build_is_refused()
     print("Demo smoke test passed")
 
