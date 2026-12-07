@@ -24,9 +24,13 @@ ADR-029.
 
 ## [1.9.3] - 2026-12-07
 
+### Security
+
+- Updated `serde_json` to 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650.
+
 ### Changed
 
-- Maintenance only; no user-visible changes.
+- Redis 8.12.1 (was 8.12.0).
 
 ## [1.9.2] - 2026-12-05
 
