@@ -28,6 +28,10 @@ ADR-029.
 
 - Replace yanked serde 1.0.229 with 1.0.230 (#88)
 
+### Changed
+
+- Build with Rust 1.101.0 (was 1.100.0) and update the crates in all three lockfiles (#89)
+
 ## [1.9.3] - 2026-12-07
 
 ### Security
