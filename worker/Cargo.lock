@@ -1125,7 +1125,7 @@ dependencies = [
 
 [[package]]
 name = "genetics-processor"
-version = "1.9.3"
+version = "1.9.4"
 dependencies = [
  "anyhow",
  "arrow",
@@ -1152,7 +1152,7 @@ dependencies = [
 
 [[package]]
 name = "genetics-worker"
-version = "1.9.3"
+version = "1.9.4"
 dependencies = [
  "anyhow",
  "argon2",
