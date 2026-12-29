@@ -4,8 +4,8 @@
 # Description: Rust dependencies for genetics processing worker
 # Author: Matt Barham
 # Created: 2025-11-06
-# Modified: 2026-12-05
-# Version: 1.5.0
+# Modified: 2026-12-29
+# Version: 1.5.1
 # ==============================================================================
 # Security: All versions pinned to latest stable releases (no RC/alpha/beta)
 # Review Date: 2025-11-06
@@ -17,7 +17,7 @@ name = "genetics-worker"
 version = "1.9.3"
 edition = "2024"
 authors = ["Matt Barham"]
-rust-version = "1.100.0"
+rust-version = "1.101.0"
 
 # ==============================================================================
 # ASYNC RUNTIME
